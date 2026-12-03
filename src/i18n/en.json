@@ -9,12 +9,12 @@
   "hero": {
     "eyebrow": "Personal training · Nutrition · Yoga · Fascia in Zürich",
     "title": "Forma by Angelina",
-    "tagline": "Body-led training in Zürich for strength, mobility and recovery.",
+    "tagline": "Body-centred training in Zürich for strength, mobility and recovery.",
     "cta": "Book a session"
   },
   "services": {
     "title": "Services",
-    "subtitle": "All four focuses are booked as the same session.",
+    "subtitle": "You book all four as the same session, at the same hourly rate.",
     "book": "Book",
     "perHour": "/ hr",
     "personalTraining": {
@@ -23,7 +23,7 @@
     },
     "nutrition": {
       "title": "Nutrition Coaching",
-      "description": "Nutrition coaching without rigid rules that fits your everyday life and that you can keep up long term. The focus is on your energy and well-being."
+      "description": "Nutrition coaching that fits your everyday life and that you can keep up long term, without rigid rules. The focus is on your energy and well-being."
     },
     "yoga": {
       "title": "Yoga",
@@ -31,7 +31,7 @@
     },
     "physioFascia": {
       "title": "Physical Therapy & Fascia Release",
-      "description": "Targeted fascia and bodywork that releases tension and supports recovery, so you regain mobility."
+      "description": "Targeted fascia work and bodywork that releases tension and supports recovery, so you regain mobility."
     }
   },
   "packages": {
@@ -41,7 +41,7 @@
     "perSession": "CHF {price} per session",
     "buy": "Buy",
     "soon": "Coming soon",
-    "note": "After purchase you book each session individually via your personal booking link."
+    "note": "After you buy a package, you book each session individually via your personal booking link."
   },
   "about": {
     "title": "About Angelina",
@@ -52,7 +52,7 @@
     "title": "Book a session",
     "subtitle": "{price} per hour. Book 1 or 2 hours.",
     "hours": "{h} h",
-    "loading": "Loading booking calendar …"
+    "loading": "Loading booking calendar…"
   },
   "footer": {
     "contactTitle": "Contact",

@@ -14,7 +14,7 @@
   },
   "services": {
     "title": "Angebot",
-    "subtitle": "Alle vier Schwerpunkte buchst du über dieselbe Session.",
+    "subtitle": "Für alle vier Schwerpunkte buchst du dieselbe Session zum selben Stundenpreis.",
     "book": "Buchen",
     "perHour": "/ Std.",
     "personalTraining": {
@@ -45,7 +45,7 @@
   },
   "about": {
     "title": "Über Angelina",
-    "bio": "Angelina Bogner ist Personal Trainerin und Bewegungscoach in Zürich. In Forma bringt sie Krafttraining, Ernährung, Yoga und Faszienarbeit zusammen. Sie arbeitet ruhig und plant jede Session nach deinem aktuellen Stand, damit du kräftiger und beweglicher wirst und dich wohler fühlst.",
+    "bio": "Angelina Bogner ist Personal Trainerin und Bewegungscoach in Zürich. Mit Forma bringt sie Krafttraining, Ernährung, Yoga und Faszienarbeit zusammen. Sie arbeitet ruhig und plant jede Session nach deinem aktuellen Stand, damit du kräftiger und beweglicher wirst und dich wohler fühlst.",
     "imageAlt": "Porträt von Angelina Bogner"
   },
   "booking": {

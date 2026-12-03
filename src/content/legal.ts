@@ -70,7 +70,7 @@ const de: Record<LegalDocId, LegalDoc> = {
       {
         heading: 'Verantwortliche Stelle',
         blocks: [
-          'Diese Datenschutzerklärung erklärt, welche Personendaten {business} bearbeitet, wenn du diese Website besuchst, einen Termin buchst oder bezahlst. Sie richtet sich nach dem Schweizer Datenschutzgesetz (DSG).',
+          'Diese Datenschutzerklärung beschreibt, welche Personendaten {business} bearbeitet, wenn du diese Website besuchst, einen Termin buchst oder bezahlst. Sie richtet sich nach dem Schweizer Datenschutzgesetz (DSG).',
           { lines: addressLines },
           'E-Mail: {email}',
         ],
@@ -78,7 +78,7 @@ const de: Record<LegalDocId, LegalDoc> = {
       {
         heading: 'Besuch der Website',
         blocks: [
-          'Die Website wird über Cloudflare (Cloudflare, Inc., USA) ausgeliefert. Beim Aufruf verarbeitet Cloudflare technische Daten wie IP-Adresse, Zeitpunkt, aufgerufene Seite und Browsertyp, um die Seite auszuliefern und vor Angriffen zu schützen.',
+          'Die Website wird über Cloudflare (Cloudflare, Inc., USA) ausgeliefert. Beim Aufruf bearbeitet Cloudflare technische Daten wie IP-Adresse, Zeitpunkt, aufgerufene Seite und Browsertyp, um die Seite auszuliefern und vor Angriffen zu schützen.',
           'Die Website setzt keine Analyse- oder Werbe-Tools ein. Sie speichert in deinem Browser (localStorage) nur, ob du die helle oder dunkle Ansicht und Deutsch oder Englisch gewählt hast. Die Schriften liegen auf dem eigenen Server; es werden keine Schriften von Drittanbietern geladen.',
         ],
       },
@@ -184,21 +184,21 @@ const en: Record<LegalDocId, LegalDoc> = {
       {
         heading: 'Booking a session',
         blocks: [
-          'The booking calendar is provided by Cal.com (Cal.com, Inc., USA) through its EU instance, cal.eu. When you book, you enter your name, email address, the time and, if you like, a note. This data is used to confirm, hold and, if needed, reschedule the session. Cal.com may set cookies that the booking needs to work.',
+          'The booking calendar is provided by Cal.com (Cal.com, Inc., USA) through its EU instance, cal.eu. When you book, you enter your name, email address, the time and, if you like, a note. This data is used to confirm, run and, if needed, reschedule the session. Cal.com may set cookies that the booking needs to work.',
           'Cal.com privacy policy: https://cal.com/privacy',
         ],
       },
       {
         heading: 'Payments',
         blocks: [
-          'Online payments by card or TWINT are processed by Stripe (Stripe Payments Europe, Ltd., Ireland). Stripe receives your name, email address, the amount and your payment details. {business} never sees full card details.',
+          'Online payments by card or TWINT are processed by Stripe (Stripe Payments Europe, Ltd., Ireland). Stripe receives your name, email address, the amount and your payment details. {business} does not see full card details.',
           'Stripe privacy policy: https://stripe.com/ch/privacy',
         ],
       },
       {
         heading: 'Health information',
         blocks: [
-          'Information you share about pain, injuries or medication for your training is sensitive personal data. It is used only to plan and run your sessions and is not passed on to third parties unless you explicitly agree.',
+          'Information you share about symptoms, injuries or medication for your training is sensitive personal data. It is used only to plan and run your sessions and is not passed on to third parties unless you explicitly agree.',
         ],
       },
       {

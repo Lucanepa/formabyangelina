@@ -29,11 +29,14 @@ First Playwright run needs the browser once: `npx playwright install chromium`.
 
 ### Content & config
 
-Copy is written in `src/i18n/de.json` (primary) + `src/i18n/en.json`. Two items still need
+Copy is written in `src/i18n/de.json` (primary) + `src/i18n/en.json`. These items still need
 Angelina's real input before launch:
 
-- **About photo** — the About section shows a placeholder portrait; drop in a real image of Angelina (e.g. `/about.jpg`).
-- **Legal notice / Impressum** — `footer.legal` currently states only the verified facts (business name, proprietor Angelina Bogner, Zürich). Swiss law / Stripe expect full details (address, contact, and UID if registered) — extend it before enabling payments.
+- **About photo**: the About section shows a placeholder portrait; drop in a real image of Angelina (e.g. `/about.jpg`).
+- **Impressum details**: fill in `street`, `postalCode`, `email` and `uid` in `src/config/legal.ts`.
+  Until then the legal pages show them as highlighted `[…]` markers. If the business has no UID
+  (no commercial-register or VAT entry), set `uid: null` and the UID section disappears.
+  Swiss law and Stripe expect a full address and an email before payments go live.
 - **Booking** — `src/config/booking.ts`: Cal.com **EU instance** (`www.cal.eu`), handle `formabyangelina`. Session is **CHF 100/hour**, offered as **1 / 2 hours** — one event type per length (`coaching`, `coaching-120`) so Stripe charges the right amount. The four service cards are descriptive focuses that all link to the Booking section, where a duration switch picks the event.
 
 Dates/times: always go through `formatDate` / `formatTime` in `src/lib/utils.ts` (de-CH, `dd.mm.yyyy` and 24h `HH:MM`). Colours: use the semantic token utilities only (e.g. `bg-primary`, `text-muted-foreground`) — never raw hex.
@@ -87,8 +90,34 @@ bundle up front, then book sessions for free.
    no Stripe *Require payment*), shared as a private link with package clients to redeem
    their sessions. Track remaining sessions manually (fine for a solo practice).
 
-> The legal notice / imprint in the footer (`footer.legal` in the i18n files) is
-> **required** before enabling Stripe/TWINT — fill it in with the real business details.
+> The Impressum (`src/config/legal.ts`) must be complete before enabling Stripe/TWINT.
+
+## Legal pages
+
+`/impressum` and `/datenschutz` render `src/pages/LegalPage.tsx` with the text in
+`src/content/legal.ts` (DE + EN) and the business details from `src/config/legal.ts`.
+The privacy policy covers Cloudflare hosting, the Cal.com embed, Stripe payments, health
+information, retention and rights under the Swiss DSG. It is a starting point, not legal
+advice: have it checked, and update it whenever a new service (analytics, newsletter, a
+contact form) is added.
+
+## Build output and SEO
+
+`npm run build` type-checks, builds the client, then prerenders every page to static HTML
+(`scripts/prerender.mjs` via `src/entry-server.tsx`): `dist/index.html`, `dist/impressum.html`,
+`dist/datenschutz.html`. Search engines and link previews see the full content without
+JavaScript; in the browser, React replaces the markup on load and applies the saved language.
+New pages go in `src/routes.ts` (and `heads` in the prerender script for their title).
+
+The share image `public/og-image.png` (1200×630) is generated from `scripts/og-image.html`
+with `npm run og-image`. Set `CHROMIUM_PATH` to use an existing Chromium for this and for
+the e2e tests.
+
+## CI
+
+`.github/workflows/ci.yml` runs the build, unit tests and Playwright e2e tests on every pull
+request and on pushes to `main`. Cloudflare Pages deploys `main` independently, so check
+that CI is green before merging.
 
 ## Deploy — Cloudflare Pages (GitHub integration)
 
