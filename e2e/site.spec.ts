@@ -34,3 +34,21 @@ test('booking embed mounts', async ({ page }) => {
   // Cal.com injects an <iframe> into the embed container once mounted.
   await expect(embed.locator('iframe')).toHaveCount(1, { timeout: 15_000 })
 })
+
+test('footer links to the Impressum and privacy policy', async ({ page }) => {
+  const footer = page.locator('footer')
+  await footer.getByRole('link', { name: 'Impressum' }).click()
+  await expect(page).toHaveURL(/\/impressum$/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Impressum')
+
+  await page.locator('footer').getByRole('link', { name: 'Datenschutz' }).click()
+  await expect(page).toHaveURL(/\/datenschutz$/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Datenschutzerklärung')
+})
+
+test('legal pages link back to the home page sections', async ({ page }) => {
+  await page.goto('/impressum')
+  await page.getByRole('link', { name: 'Angebot' }).click()
+  await expect(page).toHaveURL(/\/#services$/)
+  await expect(page.getByTestId('hero')).toBeVisible()
+})

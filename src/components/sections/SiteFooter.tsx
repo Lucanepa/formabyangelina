@@ -1,6 +1,10 @@
 import { MapPin } from '@phosphor-icons/react'
 import { LogoLockup } from '@/components/Logo'
 import { useT } from '@/i18n'
+import { legalPaths } from '@/routes'
+
+const linkClass =
+  'rounded-sm font-medium text-foreground underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
 
 export function SiteFooter() {
   const t = useT()
@@ -17,7 +21,7 @@ export function SiteFooter() {
             </li>
             <li>
               <a
-                href="#booking"
+                href="/#booking"
                 className="rounded-sm font-medium text-foreground underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 {t('nav.book')}
@@ -30,6 +34,18 @@ export function SiteFooter() {
         <div>
           <h3 className="text-sm font-semibold text-foreground">{t('footer.legalTitle')}</h3>
           <p className="mt-3 max-w-prose text-sm text-muted-foreground">{t('footer.legal')}</p>
+          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <li>
+              <a href={legalPaths.impressum} className={linkClass}>
+                {t('footer.impressum')}
+              </a>
+            </li>
+            <li>
+              <a href={legalPaths.privacy} className={linkClass}>
+                {t('footer.privacy')}
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
 

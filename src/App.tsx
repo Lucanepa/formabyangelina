@@ -6,19 +6,28 @@ import { About } from '@/components/sections/About'
 import { Booking } from '@/components/sections/Booking'
 import { Packages } from '@/components/sections/Packages'
 import { SiteFooter } from '@/components/sections/SiteFooter'
+import { LegalPage } from '@/pages/LegalPage'
+import type { Page } from '@/routes'
 
-export default function App() {
+export default function App({ page = { kind: 'home' } }: { page?: Page }) {
   const { dark, toggle } = useDarkMode()
+  const home = page.kind === 'home'
 
   return (
     <div id="top" className="min-h-screen bg-background text-foreground">
-      <SiteHeader dark={dark} onToggleTheme={toggle} />
+      <SiteHeader dark={dark} onToggleTheme={toggle} home={home} />
       <main>
-        <Hero />
-        <Services />
-        <About />
-        <Booking dark={dark} />
-        <Packages />
+        {page.kind === 'legal' ? (
+          <LegalPage doc={page.doc} />
+        ) : (
+          <>
+            <Hero />
+            <Services />
+            <About />
+            <Booking dark={dark} />
+            <Packages />
+          </>
+        )}
       </main>
       <SiteFooter />
     </div>

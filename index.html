@@ -5,37 +5,49 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Forma by Angelina – Personal Training, Ernährung, Yoga & Faszien in Zürich</title>
+    <title>Personal Training, Ernährung, Yoga & Faszien in Zürich – Forma by Angelina</title>
     <meta
       name="description"
-      content="Körperzentriertes Training und Bewegung in Zürich: Personal Training, Ernährungscoaching, Yoga und Faszien-Release. Online buchbar ab CHF 100/Std."
+      content="Körperzentriertes Training in Zürich: Personal Training, Ernährungscoaching, Yoga und Faszien-Release. Online buchbar, CHF 100 pro Stunde."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://www.formabyangelina.ch/" />
     <meta name="theme-color" content="#c2674a" />
+
+    <!-- Apply the saved (or OS) dark mode before the first paint; mirrors src/hooks/useDarkMode.ts. -->
+    <script>
+      try {
+        var t = localStorage.getItem('forma.theme')
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches))
+          document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Forma by Angelina" />
     <meta property="og:locale" content="de_CH" />
     <meta property="og:url" content="https://www.formabyangelina.ch/" />
-    <meta property="og:title" content="Forma by Angelina – Training, Bewegung & Erholung in Zürich" />
+    <meta property="og:title" content="Forma by Angelina – Personal Training in Zürich" />
     <meta
       property="og:description"
-      content="Personal Training, Ernährungscoaching, Yoga und Faszien-Release in Zürich. Online buchbar ab CHF 100/Std."
+      content="Personal Training, Ernährungscoaching, Yoga und Faszien-Release in Zürich. Online buchbar, CHF 100 pro Stunde."
     />
-    <!-- NOTE: interim share image — replace with a dedicated 1200×630 raster (PNG/JPG) for rich previews. -->
-    <meta property="og:image" content="https://www.formabyangelina.ch/logo-forma.svg" />
-    <meta property="og:image:alt" content="Forma by Angelina" />
+    <!-- Share image: regenerate with `npm run og-image` (source: scripts/og-image.html). -->
+    <meta property="og:image" content="https://www.formabyangelina.ch/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Forma by Angelina – Personal Training, Ernährung, Yoga und Faszienarbeit in Zürich" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Forma by Angelina – Training, Bewegung & Erholung in Zürich" />
+    <meta name="twitter:title" content="Forma by Angelina – Personal Training in Zürich" />
     <meta
       name="twitter:description"
-      content="Personal Training, Ernährungscoaching, Yoga und Faszien-Release in Zürich. Online buchbar ab CHF 100/Std."
+      content="Personal Training, Ernährungscoaching, Yoga und Faszien-Release in Zürich. Online buchbar, CHF 100 pro Stunde."
     />
-    <meta name="twitter:image" content="https://www.formabyangelina.ch/logo-forma.svg" />
+    <meta name="twitter:image" content="https://www.formabyangelina.ch/og-image.png" />
 
     <!-- Structured data: local business -->
     <script type="application/ld+json">
@@ -43,9 +55,10 @@
         "@context": "https://schema.org",
         "@type": "HealthAndBeautyBusiness",
         "name": "Forma by Angelina",
-        "description": "Körperzentriertes Training und Bewegung in Zürich: Personal Training, Ernährungscoaching, Yoga und Faszien-Release.",
+        "description": "Körperzentriertes Training in Zürich: Personal Training, Ernährungscoaching, Yoga und Faszien-Release.",
         "url": "https://www.formabyangelina.ch/",
-        "image": "https://www.formabyangelina.ch/logo-forma.svg",
+        "image": "https://www.formabyangelina.ch/og-image.png",
+        "logo": "https://www.formabyangelina.ch/logo-forma.svg",
         "founder": { "@type": "Person", "name": "Angelina Bogner" },
         "areaServed": { "@type": "City", "name": "Zürich" },
         "address": { "@type": "PostalAddress", "addressLocality": "Zürich", "addressCountry": "CH" },
