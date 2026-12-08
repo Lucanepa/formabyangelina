@@ -46,6 +46,14 @@
   "about": {
     "title": "Über Angelina",
     "bio": "Angelina Bogner ist Personal Trainerin und Bewegungscoach in Zürich. Mit Forma bringt sie Krafttraining, Ernährung, Yoga und Faszienarbeit zusammen. Sie arbeitet ruhig und plant jede Session nach deinem aktuellen Stand, damit du kräftiger und beweglicher wirst und dich wohler fühlst.",
+    "credentialsTitle": "Ausbildung & Erfahrung",
+    "credentials": {
+      "education": "Ausbildung zur Physiotherapeutin, Abschluss 2012 in Bayern",
+      "experience": "Seit 2012 als Physiotherapeutin in Bayern und in der Schweiz tätig, mit Schwerpunkt auf Faszien, Sportrehabilitation und Lymphdrainage",
+      "yoga": "Ausbildung zur Yogalehrerin, 2022 bei AirYoga in Zürich",
+      "nutrition": "Ausbildung zum Ernährungscoach, 2023 an der SAFS in Zürich",
+      "emr": "EMR-anerkannt für manuelle Lymphdrainage"
+    },
     "imageAlt": "Porträt von Angelina Bogner"
   },
   "booking": {
