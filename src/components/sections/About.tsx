@@ -27,18 +27,18 @@ export function About() {
 
         <div>
           <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('about.title')}</h2>
-          <p className="mt-4 max-w-prose text-muted-foreground">{t('about.bio')}</p>
+          <p className="mt-4 max-w-prose text-justify hyphens-auto text-muted-foreground">{t('about.bio')}</p>
 
           <h3 className="mt-8 text-lg font-semibold tracking-tight">
             {t('about.credentialsTitle')}
           </h3>
           <ul className="mt-3 space-y-3" data-testid="about-credentials">
             {credentials.map(({ key, Icon }) => (
-              <li key={key} className="flex gap-3 text-sm text-muted-foreground">
-                <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-md bg-accent text-accent-foreground">
+              <li key={key} className="flex items-center gap-3 text-sm text-muted-foreground">
+                <span className="grid size-7 shrink-0 place-items-center rounded-md bg-accent text-accent-foreground">
                   <Icon className="size-4" weight="duotone" />
                 </span>
-                <span>{t(`about.credentials.${key}`)}</span>
+                <span className="text-justify hyphens-auto">{t(`about.credentials.${key}`)}</span>
               </li>
             ))}
           </ul>
