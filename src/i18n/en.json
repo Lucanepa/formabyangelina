@@ -46,6 +46,14 @@
   "about": {
     "title": "About Angelina",
     "bio": "Angelina Bogner is a personal trainer and movement coach in Zürich. Forma brings together her work in strength training, nutrition, yoga and fascia release. She works calmly and plans each session around where you are right now, so you get stronger and more mobile and feel better in your body.",
+    "credentialsTitle": "Training & experience",
+    "credentials": {
+      "education": "Qualified as a physiotherapist in Bavaria in 2012",
+      "experience": "Has worked as a physiotherapist in Bavaria and Switzerland since 2012, focusing on fascia, sports rehabilitation and lymphatic drainage",
+      "yoga": "Yoga teacher training at AirYoga in Zürich, 2022",
+      "nutrition": "Nutrition coach training at SAFS in Zürich, 2023",
+      "emr": "EMR-recognised for manual lymphatic drainage"
+    },
     "imageAlt": "Portrait of Angelina Bogner"
   },
   "booking": {

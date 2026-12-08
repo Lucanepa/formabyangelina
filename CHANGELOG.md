@@ -6,6 +6,12 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- **Training & experience** list in the About section (DE + EN): physiotherapy training
+  (Bavaria, 2012), physiotherapy work in Bavaria and Switzerland since 2012, yoga teacher
+  training (AirYoga Zürich, 2022), nutrition coach training (SAFS Zürich, 2023) and EMR
+  recognition for manual lymphatic drainage.
+
 ## [1.1.0] — 2026-12-03
 
 ### Added
