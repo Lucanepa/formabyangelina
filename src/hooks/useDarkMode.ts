@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import { flushSync } from 'react-dom'
 
 /**
  * Dark mode via a `.dark` class on <html>. Persists the choice and falls back
@@ -23,7 +24,17 @@ export function useDarkMode() {
     window.localStorage.setItem(STORAGE_KEY, dark ? 'dark' : 'light')
   }, [dark])
 
-  const toggle = useCallback(() => setDark((d) => !d), [])
+  // Crossfade the theme switch when the browser supports View Transitions.
+  const toggle = useCallback(() => {
+    const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown }
+    const next = !dark
+    const apply = () => {
+      document.documentElement.classList.toggle('dark', next)
+      setDark(next)
+    }
+    if (!doc.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) apply()
+    else doc.startViewTransition(() => flushSync(apply))
+  }, [dark])
 
   return { dark, toggle }
 }

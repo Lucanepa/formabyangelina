@@ -9,7 +9,7 @@ export function LanguageToggle() {
       size="sm"
       aria-label={t('actions.toggleLanguage')}
       onClick={toggleLang}
-      className="font-medium uppercase tabular-nums"
+      className="min-w-11 font-medium uppercase tabular-nums"
     >
       {lang === 'de' ? 'EN' : 'DE'}
     </Button>

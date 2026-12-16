@@ -13,7 +13,7 @@ export function Services() {
   const t = useT()
   return (
     <section id="services" className="mx-auto max-w-5xl scroll-mt-20 px-5 py-16">
-      <div className="mb-8">
+      <div className="reveal-on-scroll mb-8">
         <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('services.title')}</h2>
         <p className="mt-1 text-muted-foreground">{t('services.subtitle')}</p>
       </div>
@@ -25,12 +25,12 @@ export function Services() {
             <Card
               key={s.id}
               data-testid={`service-card-${s.id}`}
-              className="flex flex-col rounded-xl shadow-card"
+              className="reveal-on-scroll flex flex-col rounded-xl shadow-card"
             >
               <CardHeader>
                 <div className="flex items-center gap-3">
                   <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-accent text-accent-foreground">
-                    <Icon className="size-5" weight="duotone" />
+                    <Icon className="size-5" weight="duotone" aria-hidden />
                   </span>
                   <CardTitle>{t(`services.${s.i18nKey}.title`)}</CardTitle>
                 </div>
@@ -39,7 +39,7 @@ export function Services() {
                 {t(`services.${s.i18nKey}.description`)}
               </CardContent>
               <CardFooter className="items-center justify-between">
-                <span className="text-sm font-medium">
+                <span className="text-sm font-medium tabular-nums">
                   {formatCHF(calcom.hourlyCHF)}{' '}
                   <span className="text-muted-foreground">{t('services.perHour')}</span>
                 </span>

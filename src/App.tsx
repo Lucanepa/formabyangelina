@@ -11,7 +11,7 @@ export default function App() {
   const { dark, toggle } = useDarkMode()
 
   return (
-    <div id="top" className="min-h-screen bg-background text-foreground">
+    <div id="top" className="min-h-dvh bg-background text-foreground">
       <SiteHeader dark={dark} onToggleTheme={toggle} />
       <main>
         <Hero />

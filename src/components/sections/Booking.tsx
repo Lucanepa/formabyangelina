@@ -14,12 +14,13 @@ import { useI18n } from '@/i18n'
 export function Booking({ dark }: { dark: boolean }) {
   const { t } = useI18n()
   const theme = dark ? 'dark' : 'light'
+  // Cal loads its script async, so text paints first; 640 px is reserved to avoid layout shift.
   const [hours, setHours] = useState(defaultBookingOption.hours)
   const selected = bookingOptions.find((o) => o.hours === hours) ?? defaultBookingOption
 
   return (
     <section id="booking" className="mx-auto max-w-5xl scroll-mt-20 px-5 py-16">
-      <div className="mb-6">
+      <div className="reveal-on-scroll mb-6">
         <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('booking.title')}</h2>
         <p className="mt-1 text-muted-foreground">
           {t('booking.subtitle', { price: formatCHF(calcom.hourlyCHF) })}
@@ -40,14 +41,16 @@ export function Booking({ dark }: { dark: boolean }) {
             aria-pressed={o.hours === hours}
             onClick={() => setHours(o.hours)}
           >
-            {t('booking.hours', { h: o.hours })} · {formatCHF(o.priceCHF)}
+            <span className="tabular-nums">
+              {t('booking.hours', { h: o.hours })} · {formatCHF(o.priceCHF)}
+            </span>
           </Button>
         ))}
       </div>
 
       <div
         data-testid="booking-embed"
-        className="overflow-hidden rounded-2xl border border-border bg-card shadow-card"
+        className="box-content min-h-[640px] overflow-hidden rounded-2xl border border-border bg-card shadow-card"
       >
         <Cal
           /* Re-mount when the chosen event or theme changes. */
