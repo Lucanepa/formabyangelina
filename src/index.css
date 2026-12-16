@@ -15,9 +15,9 @@
   --card-foreground: hsl(28 13% 19%);
   --popover: hsl(40 50% 98%);
   --popover-foreground: hsl(28 13% 19%);
-  --primary: hsl(15 50% 53%);
+  --primary: #a8553b; /* deepened clay: 4.8:1 with cream text */
   --primary-foreground: hsl(40 44% 96%);
-  --primary-hover: #a8553b;
+  --primary-hover: #8a4530;
   --secondary: hsl(35 35% 81%);
   --secondary-foreground: hsl(28 13% 19%);
   --muted: hsl(37 33% 90%);
@@ -42,9 +42,9 @@
   --card-foreground: hsl(38 30% 90%);
   --popover: hsl(28 13% 16%);
   --popover-foreground: hsl(38 30% 90%);
-  --primary: hsl(15 55% 58%);
+  --primary: #a8553b;
   --primary-foreground: hsl(40 40% 95%);
-  --primary-hover: #a8553b;
+  --primary-hover: #8a4530;
   --secondary: hsl(32 14% 26%);
   --secondary-foreground: hsl(38 30% 90%);
   --muted: hsl(30 10% 22%);
