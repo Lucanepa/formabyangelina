@@ -2,7 +2,7 @@ import { MapPin } from '@phosphor-icons/react'
 import { LogoLockup } from '@/components/Logo'
 import { useT } from '@/i18n'
 
-export function SiteFooter() {
+export function SiteFooter({ bookingHref = '#booking' }: { bookingHref?: string }) {
   const t = useT()
   const year = new Date().getFullYear()
   return (
@@ -17,7 +17,7 @@ export function SiteFooter() {
             </li>
             <li>
               <a
-                href="#booking"
+                href={bookingHref}
                 className="rounded-sm font-medium text-foreground underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 {t('nav.book')}
