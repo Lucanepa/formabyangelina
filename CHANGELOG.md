@@ -7,6 +7,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Added
+- **Plan pages** — standalone, bilingual plan pages rendered by `PlanPage` from typed
+  content in `src/plans/`. First plan: **Glute recomposition** (12 weeks: nutrition
+  targets, weekly programme, progression rule, cardio, recovery, tracking) at
+  `/glute_reconstruction`. Each plan is its own Vite HTML entry, so it is served on any
+  static host without rewrite rules; the page is `noindex` and not in the nav or sitemap.
 - **SEO essentials** — `public/robots.txt` + `public/sitemap.xml`; German `<title>` and
   meta description, `canonical`, `theme-color`, Open Graph + Twitter cards, and
   `HealthAndBeautyBusiness` JSON-LD (Zürich, services, CHF 100–200). Share image is an

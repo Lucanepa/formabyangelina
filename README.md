@@ -38,6 +38,21 @@ Angelina's real input before launch:
 
 Dates/times: always go through `formatDate` / `formatTime` in `src/lib/utils.ts` (de-CH, `dd.mm.yyyy` and 24h `HH:MM`). Colours: use the semantic token utilities only (e.g. `bg-primary`, `text-muted-foreground`) — never raw hex.
 
+## Plan pages
+
+Client plans are standalone pages outside the home page, e.g.
+[`/glute_reconstruction`](https://www.formabyangelina.ch/glute_reconstruction/).
+
+- **Content** — one typed file per plan in `src/plans/` (`glute-reconstruction.ts`), with a
+  `de` and an `en` object that must keep the same sections and rows. `PlanPage.tsx` renders it.
+- **URL** — each plan is its own HTML entry (`glute_reconstruction/index.html` → listed in
+  `build.rollupOptions.input` in `vite.config.ts`), so `dist/<slug>/index.html` is served by any
+  static host. `PLAN_SLUGS` in `src/plans/slugs.ts` forwards `/<slug>` to `/<slug>/` where a host
+  answers with the home page.
+- **Visibility** — plan pages are `noindex, nofollow`, and are not linked from the nav or the sitemap.
+- **Add a plan** — copy the content file, the `*.main.tsx` entry and the HTML folder, then add the
+  slug to `vite.config.ts` and `PLAN_SLUGS`.
+
 ## Booking & payments
 
 Booking runs through **Cal.com's EU instance** (`www.cal.eu`) via `@calcom/embed-react`:
