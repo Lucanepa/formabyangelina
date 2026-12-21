@@ -50,8 +50,12 @@ Client plans are standalone pages outside the home page, e.g.
   static host. `PLAN_SLUGS` in `src/plans/slugs.ts` forwards `/<slug>` to `/<slug>/` where a host
   answers with the home page.
 - **Visibility** — plan pages are `noindex, nofollow`, and are not linked from the nav or the sitemap.
-- **Add a plan** — copy the content file, the `*.main.tsx` entry and the HTML folder, then add the
-  slug to `vite.config.ts` and `PLAN_SLUGS`.
+- **Add a plan** — copy the content file, the `*.main.tsx` entry and the HTML folder, then:
+  - in the copied content file, rename the export and set the new `slug`;
+  - in the copied `*.main.tsx`, import and pass the new content;
+  - in the copied `index.html`, point the `<script>` at the new `*.main.tsx` and update `<title>`
+    and `<meta name="description">` (otherwise the new URL renders and describes the old plan);
+  - add the slug to `build.rollupOptions.input` in `vite.config.ts` and to `PLAN_SLUGS`.
 
 ## Booking & payments
 

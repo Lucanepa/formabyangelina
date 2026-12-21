@@ -26,7 +26,7 @@ describe('PlanPage — glute reconstruction', () => {
 
   it('renders the German plan by default', () => {
     renderPlan()
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Glute-Rekomposition')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Glute-Aufbauphase')
     expect(screen.getByTestId('plan-disclaimer')).toHaveTextContent('keine medizinische Beratung')
   })
 
@@ -39,14 +39,18 @@ describe('PlanPage — glute reconstruction', () => {
     }
   })
 
-  it('shows three training days with three exercises each', () => {
+  it('shows every training day with all its exercises', () => {
     renderPlan()
+    const block = gluteReconstruction.content.de.sections
+      .flatMap((s) => s.blocks)
+      .find((b) => b.kind === 'days')
+    if (block?.kind !== 'days') throw new Error('plan has no training days')
     const days = screen.getAllByTestId('plan-day')
-    expect(days).toHaveLength(3)
-    for (const day of days) {
-      // header row + 3 exercises
-      expect(within(day).getAllByRole('row')).toHaveLength(4)
-    }
+    expect(days).toHaveLength(block.days.length)
+    days.forEach((day, i) => {
+      // desktop table: header row + one row per exercise
+      expect(within(day).getAllByRole('row')).toHaveLength(block.days[i].rows.length + 1)
+    })
   })
 
   it('links booking back to the home page', () => {

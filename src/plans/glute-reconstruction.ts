@@ -1,23 +1,23 @@
 import type { Plan } from './types'
 
 /**
- * Glute recomposition — 12-week plan, served at /glute_reconstruction.
+ * Glute growth phase — 12-week plan, served at /glute_reconstruction.
  * Edit the copy here; keep `de` and `en` in step (same sections, same rows).
  */
 export const gluteReconstruction: Plan = {
   slug: 'glute_reconstruction',
   content: {
     en: {
-      eyebrow: '12-week plan · 3 sessions a week',
-      title: 'Glute recomposition',
+      eyebrow: '12-week growth phase · 3 sessions a week',
+      title: 'Glute growth phase',
       summary:
-        'Fuller upper and outer glutes, gradual fat loss, no deliberate thigh growth. Built for an experienced lifter: 3–5 years of training, 60–65 kg.',
+        'Fuller upper and outer glutes, more overall size and a higher, rounder shape, while keeping the existing lower-glute volume and the thighs slim.',
       stats: [
-        { label: 'Protein', value: '110–140 g' },
+        { label: 'Calories', value: 'Maintenance' },
+        { label: 'Protein', value: '110–130 g' },
         { label: 'Fat', value: '50–65 g' },
-        { label: 'Calories', value: '5–10% below maintenance' },
-        { label: 'Training', value: '24 sets a week' },
-        { label: 'Steps', value: 'One fixed daily target' },
+        { label: 'Training', value: '22 sets a week' },
+        { label: 'Hip thrust', value: '2× a week' },
         { label: 'Sleep', value: '7–9 h' },
       ],
       sections: [
@@ -26,59 +26,52 @@ export const gluteReconstruction: Plan = {
           title: 'Priorities',
           blocks: [
             {
-              kind: 'list',
-              ordered: true,
-              items: [
-                'Grow the upper and outer glutes.',
-                'Keep the glute projection you already have.',
-                'Lose body fat gradually.',
-                'Maintain leg muscle without pushing quad growth.',
-                'A smaller-looking waist through gradual recomposition.',
+              kind: 'table',
+              head: ['Area', 'Priority'],
+              rows: [
+                ['Upper gluteus maximus: fullness just below the lower back', 'Very high'],
+                ['Gluteus medius: upper-outer fullness for a rounder shape', 'Very high'],
+                ['Overall size and projection', 'High'],
+                ['Lower glutes', 'Maintain'],
+                ['Thighs', 'Keep slim: no extra thigh work'],
               ],
             },
             {
               kind: 'note',
-              text: 'After 3–5 years of training, muscle gain in a calorie deficit is slow. A small deficit, good recovery and steady progression give both goals the best chance. Expect subtle changes over 12 weeks.',
+              text: 'Training changes the muscle, not the skeleton: it cannot move muscle attachments, change the pelvis or raise the crease under the glutes. Expect a first visible change after 12 weeks and a clear change in shape over 6–12 months.',
             },
           ],
         },
         {
           id: 'nutrition',
           title: 'Nutrition targets',
+          lead: 'Growth comes first in this phase, so there is no calorie deficit. A deficit slows muscle gain even when strength still goes up.',
           blocks: [
             {
               kind: 'table',
               head: ['Target', 'Per day'],
               rows: [
+                ['Calories', 'Maintenance: the intake at which your weekly average weight holds steady'],
                 [
-                  'Calories',
-                  'Your measured maintenance minus 5–10%. Never more than 300–500 kcal below maintenance, and not below roughly 1,700 kcal.',
+                  'If progress stalls',
+                  'Add 100–150 kcal a day, if you are fine with gaining weight slowly',
                 ],
-                ['Protein', '110–140 g (1.8–2.2 g per kg), spread over 3–5 meals of 20–35 g'],
-                ['Fat', '50–65 g, at least 20% of calories'],
+                ['Protein', '110–130 g, spread over 3–5 meals of 20–35 g'],
+                ['Fat', '50–65 g, adjusted to total calories'],
                 ['Carbohydrates', 'The remaining calories; keep some around training'],
                 ['Water', 'About 2–2.5 L, more on active days'],
-                [
-                  'Creatine (optional)',
-                  '3–5 g creatine monohydrate. Start before the first measurements, as it adds some water weight.',
-                ],
-                ['Rate of loss', 'At most 0.25–0.5% of body weight per week'],
+                ['Creatine (optional)', '3–5 g creatine monohydrate'],
               ],
             },
-            { kind: 'heading', text: 'Find your maintenance first' },
+            { kind: 'heading', text: 'Find your maintenance' },
             {
               kind: 'list',
               ordered: true,
               items: [
-                'Log what you eat and weigh yourself every morning for 2–4 weeks.',
+                'Log what you eat and weigh yourself every morning for 2–3 weeks.',
                 'If your weekly average weight holds steady, your average intake is your maintenance.',
-                'Eat 5–10% below that.',
-                'Judge progress on 3–4 weeks of weekly averages, and compare the same phase of your cycle.',
+                'Compare weeks in the same phase of your cycle: water shifts the scale around your period.',
               ],
-            },
-            {
-              kind: 'note',
-              text: 'Run the deficit for 8–12 weeks, then return to maintenance. If your cycle runs longer than 35 days or you miss a period, go back to maintenance and see a doctor.',
             },
           ],
         },
@@ -104,46 +97,46 @@ export const gluteReconstruction: Plan = {
         {
           id: 'training',
           title: 'Weekly programme',
-          lead: '24 working sets a week: 14 for hip extension, 10 for abduction.',
+          lead: '22 working sets a week: 12 for hip extension, 10 for abduction.',
           blocks: [
             {
               kind: 'days',
               head: ['Exercise', 'Sets × reps', 'Reps in reserve', 'Rest'],
               days: [
                 {
-                  day: 'Monday',
+                  day: 'Monday · Projection and upper fullness',
                   rows: [
-                    ['Barbell hip thrust', '4 × 8–10', '1–2', '2–3 min'],
-                    ['Standing cable hip abduction', '3 × 8–12 per side', '0–1', '1–2 min'],
-                    ['Cable kickback', '2 × 10–15 per side', '0–1', '1–2 min'],
+                    ['Heavy barbell hip thrust', '4 × 6–10', '1–2', '2–3 min'],
+                    ['Standing cable hip abduction', '3 × 10–15 per side', '1–2', '1–2 min'],
+                    ['Diagonal cable kickback', '2 × 12–15 per side', '1–2', '1–2 min'],
                   ],
                 },
                 {
-                  day: 'Wednesday',
+                  day: 'Wednesday · Upper and outer roundness',
                   rows: [
-                    ['45° back extension, glute-biased', '3 × 10–15', '1–2', '2–3 min'],
-                    ['Seated hip abduction, leaning forward', '3 × 12–20', '0–1', '1–2 min'],
-                    ['Seated hip abduction, upright', '2 × 12–20', '0–1', '1–2 min'],
+                    ['45° back extension, glute-focused', '2 × 10–15', '1–2', '2–3 min'],
+                    ['Seated hip abduction', '4 × 12–20', '1–2', '1–2 min'],
                   ],
                 },
                 {
-                  day: 'Saturday',
+                  day: 'Saturday · Overall size and shape',
                   rows: [
-                    ['Romanian deadlift', '3 × 8–12', '1–2', '2–3 min'],
-                    ['Cable diagonal kickback', '2 × 10–15 per side', '0–1', '1–2 min'],
-                    ['Standing cable hip abduction', '2 × 8–12 per side', '0–1', '1–2 min'],
+                    ['Romanian deadlift', '2 × 8–12', '1–2', '2–3 min'],
+                    ['Moderate-weight hip thrust', '2 × 10–15', '1–2', '2–3 min'],
+                    ['Standing cable hip abduction', '3 × 10–15 per side', '1–2', '1–2 min'],
                   ],
                 },
               ],
             },
             {
               kind: 'note',
-              text: 'Reps in reserve is how many more reps you could have done. On abductions and kickbacks, 0–1 means the last rep is close to all you have.',
+              text: 'Reps in reserve is how many more good reps you could have done. Go to failure only now and then, on the last set of an abduction.',
             },
             {
               kind: 'list',
               items: [
-                'If you would rather avoid hamstring growth, swap the Romanian deadlift for a hip thrust at 3 × 10–12.',
+                'If you are already progressing and recovering well on 24 sets a week, there is no need to cut back to 22.',
+                'Bulgarian split squats are optional: they grow the glutes and the thighs. Leave them out to keep the thighs slim.',
                 'If this is your only training, add 2–3 weekly sets each of one push, one pull and one leg press or squat at your current loads, to maintain the rest of your body.',
               ],
             },
@@ -151,10 +144,10 @@ export const gluteReconstruction: Plan = {
             {
               kind: 'list',
               items: [
-                'Hip thrust: pause at the top and avoid overextending the lower back.',
-                'Back extension: lower into full hip flexion.',
-                'Hip abduction: controlled range, no momentum. On the cable, keep your pelvis still.',
-                'Kickbacks: avoid rotating your hips.',
+                'Hip thrust: pause briefly at the top and finish the hip extension without arching the lower back.',
+                'Cable abduction: keep the pelvis still, no swinging, and control the way back.',
+                'Romanian deadlift: push the hips back and keep a controlled stretch.',
+                'Back extension: move through the hips, not by over-arching the lower back.',
               ],
             },
           ],
@@ -162,7 +155,7 @@ export const gluteReconstruction: Plan = {
         {
           id: 'progression',
           title: 'Progression over 12 weeks',
-          lead: 'Keep the load until every set reaches the top of the rep range at the target effort. Then add the smallest increment and start again at the bottom of the range.',
+          lead: 'Keep the load until every set reaches the top of the rep range. Then add the smallest increment and start again at the bottom of the range. Push the abductions as seriously as the hip thrusts.',
           blocks: [
             {
               kind: 'table',
@@ -170,21 +163,27 @@ export const gluteReconstruction: Plan = {
               rows: [
                 [
                   '1–2',
-                  'Calibrate your loads. Take the last set of each abduction and kickback to true failure once, to learn what 0–1 reps in reserve feels like. Record starting measurements and photos.',
+                  'Set your working weights and record your starting photos, measurements and lifts.',
                 ],
-                ['3–7', 'Progress with the rule above, at the same number of sets.'],
-                [
-                  '8–11',
-                  'If hip thrust and back extension are still improving, add one set to one or two hip-extension lifts. Leave abduction sets as they are.',
-                ],
-                ['12', 'Evaluate: photos, measurements, strength.'],
+                ['3–11', 'Progress with the rule above, at the same number of sets.'],
+                ['12', 'Reassess: photos, measurements, strength and body weight.'],
               ],
             },
             {
               kind: 'list',
               items: [
-                'If a lift stalls for 2–3 weeks, check your effort first, then change the variant.',
-                'No scheduled deload. Take one half-volume week only if reps on the main lifts drop in two sessions in a row.',
+                'If a lift stalls for 2–3 weeks, check your effort, sleep and food first, then change the variant.',
+                'Take one half-volume week only if reps on the main lifts drop in two sessions in a row.',
+              ],
+            },
+            { kind: 'heading', text: 'Avoid' },
+            {
+              kind: 'list',
+              items: [
+                'Going above 24 sets a week without a clear reason.',
+                'Piling up kickback variations.',
+                'Cutting calories hard while trying to grow.',
+                'Trying to fix a pelvic tilt that has not been assessed in person.',
               ],
             },
           ],
@@ -197,20 +196,12 @@ export const gluteReconstruction: Plan = {
               kind: 'table',
               head: ['Activity', 'Dose'],
               rows: [
+                ['Walking', 'Keep your usual daily steps steady, so your maintenance stays the same'],
                 [
-                  'Walking',
-                  'One fixed daily step target between 7,000 and 10,000, as a weekly average. Set it from what you walk now.',
+                  'Incline treadmill (optional)',
+                  'Up to 2 × 20 min a week, on non-lifting days or at least 2–3 hours away from lifting',
                 ],
-                [
-                  'Incline treadmill',
-                  '2 × 20 min a week, on non-lifting days or at least 2–3 hours away from lifting',
-                ],
-                ['Cycling (optional)', '1 × 15–20 min a week'],
               ],
-            },
-            {
-              kind: 'note',
-              text: 'Moderate cardio is chosen to protect recovery, not because it burns fat better. Fat loss cannot be targeted at the stomach or thighs.',
             },
           ],
         },
@@ -221,9 +212,9 @@ export const gluteReconstruction: Plan = {
             {
               kind: 'list',
               items: [
-                'Sleep: 7–9 hours in bed each night.',
+                'Sleep: 7–9 hours a night.',
                 'Alcohol: no heavy drinking after training.',
-                'Stress: in a stressful or short-sleep week, hold your loads. A stall in such a week points to recovery, not to the programme.',
+                'Stress: in a stressful or short-sleep week, hold your loads instead of pushing them.',
               ],
             },
           ],
@@ -231,42 +222,26 @@ export const gluteReconstruction: Plan = {
         {
           id: 'tracking',
           title: 'Tracking',
+          lead: 'Every 4 weeks, under the same conditions: same time of day, same light, same clothing, not after training, and in the same phase of your cycle.',
           blocks: [
             {
               kind: 'table',
-              head: ['Measure', 'How', 'How often'],
+              head: ['Measure', 'How'],
               rows: [
-                [
-                  'Body weight',
-                  'In the morning, after the toilet. Compare weekly averages only.',
-                  'Daily, or at least 3–4 times a week',
-                ],
-                [
-                  'Waist, hip, mid-thigh',
-                  'Same spot, relaxed, at the end of a normal exhale. Average 2–3 readings.',
-                  'Every 2 weeks, same phase of your cycle',
-                ],
-                [
-                  'Photos',
-                  'Same light, distance, clothing and time of day. Not after training.',
-                  'Weeks 0, 4, 8, 12',
-                ],
-                [
-                  'Strength',
-                  'Reps at a fixed load with the same technique: hip thrust, Romanian deadlift, cable abduction.',
-                  'Every session',
-                ],
-                ['Steps, sleep, cycle', 'Weekly averages. Note the start of each period.', 'Ongoing'],
+                ['Photos', 'Relaxed from behind, from the side and at 45° from behind'],
+                ['Hip', 'Circumference at the widest point of the glutes'],
+                ['Upper hip', 'Circumference at a fixed landmark just below the waist'],
+                ['Waist and thigh', 'Waist at the narrowest point; thigh at mid-thigh'],
+                ['Strength', 'Weights and reps on every exercise, every session'],
+                ['Body weight', 'Morning weigh-ins, compared as weekly averages'],
               ],
             },
-            { kind: 'heading', text: 'Checkpoints at weeks 4, 8 and 12' },
+            { kind: 'heading', text: 'Reading the results' },
             {
               kind: 'list',
               items: [
-                'Continue if your lifts go up and your waist or weight is flat to down.',
-                'If lifts stall for 3–4 weeks with sleep and protein in order, move to maintenance calories. Do not deepen the deficit.',
-                'Your hip measurement can shrink while your glutes grow, because fat is lost there too. Judge on waist, strength and photos together.',
-                'After week 12, if your waist is down and your lifts are up, run the next block at maintenance or a small surplus.',
+                'On track: lifts going up, upper-hip and hip measurements steady or rising, thighs steady.',
+                'If lifts stall for 3–4 weeks with sleep and protein in order and weight steady, add 100–150 kcal a day.',
               ],
             },
           ],
@@ -277,16 +252,16 @@ export const gluteReconstruction: Plan = {
     },
 
     de: {
-      eyebrow: '12-Wochen-Plan · 3 Einheiten pro Woche',
-      title: 'Glute-Rekomposition',
+      eyebrow: '12-wöchige Aufbauphase · 3 Einheiten pro Woche',
+      title: 'Glute-Aufbauphase',
       summary:
-        'Vollere obere und äussere Gesässmuskulatur, langsamer Fettabbau, kein gezielter Aufbau der Oberschenkel. Ausgelegt auf eine erfahrene Trainierende: 3–5 Jahre Training, 60–65 kg.',
+        'Vollere obere und äussere Gesässmuskulatur, mehr Volumen und eine höhere, rundere Form. Das vorhandene Volumen im unteren Gesäss bleibt, die Oberschenkel bleiben schlank.',
       stats: [
-        { label: 'Protein', value: '110–140 g' },
+        { label: 'Kalorien', value: 'Erhaltung' },
+        { label: 'Protein', value: '110–130 g' },
         { label: 'Fett', value: '50–65 g' },
-        { label: 'Kalorien', value: '5–10 % unter Erhaltung' },
-        { label: 'Training', value: '24 Sätze pro Woche' },
-        { label: 'Schritte', value: 'Ein fixes Tagesziel' },
+        { label: 'Training', value: '22 Sätze pro Woche' },
+        { label: 'Hip Thrust', value: '2× pro Woche' },
         { label: 'Schlaf', value: '7–9 Std.' },
       ],
       sections: [
@@ -295,59 +270,52 @@ export const gluteReconstruction: Plan = {
           title: 'Prioritäten',
           blocks: [
             {
-              kind: 'list',
-              ordered: true,
-              items: [
-                'Obere und äussere Gesässmuskulatur aufbauen.',
-                'Die vorhandene Projektion des Gesässes erhalten.',
-                'Körperfett langsam reduzieren.',
-                'Beinmuskulatur erhalten, ohne den Quadrizeps gezielt aufzubauen.',
-                'Eine optisch schmalere Taille durch schrittweise Rekomposition.',
+              kind: 'table',
+              head: ['Bereich', 'Priorität'],
+              rows: [
+                ['Oberer Gluteus maximus: Fülle direkt unter dem unteren Rücken', 'Sehr hoch'],
+                ['Gluteus medius: Fülle oben aussen für eine rundere Form', 'Sehr hoch'],
+                ['Volumen und Projektion insgesamt', 'Hoch'],
+                ['Unteres Gesäss', 'Erhalten'],
+                ['Oberschenkel', 'Schlank halten: keine zusätzliche Beinarbeit'],
               ],
             },
             {
               kind: 'note',
-              text: 'Nach 3–5 Jahren Training geht Muskelaufbau im Kaloriendefizit langsam. Ein kleines Defizit, gute Erholung und stetige Steigerung geben beiden Zielen die beste Chance. Rechne in 12 Wochen mit feinen Veränderungen.',
+              text: 'Training verändert den Muskel, nicht das Skelett: Muskelansätze, Becken und die Gesässfalte lassen sich nicht verschieben. Rechne mit ersten sichtbaren Veränderungen nach 12 Wochen und einer deutlichen Formveränderung über 6–12 Monate.',
             },
           ],
         },
         {
           id: 'nutrition',
           title: 'Ernährungsziele',
+          lead: 'In dieser Phase geht der Aufbau vor, deshalb gibt es kein Kaloriendefizit. Ein Defizit bremst den Muskelaufbau, auch wenn die Kraft weiter steigt.',
           blocks: [
             {
               kind: 'table',
               head: ['Ziel', 'Pro Tag'],
               rows: [
+                ['Kalorien', 'Erhaltung: die Zufuhr, bei der dein Wochendurchschnitt stabil bleibt'],
                 [
-                  'Kalorien',
-                  'Dein gemessener Erhaltungsbedarf minus 5–10 %. Nie mehr als 300–500 kcal unter dem Erhaltungsbedarf und nicht unter rund 1700 kcal.',
+                  'Bei Stagnation',
+                  '100–150 kcal pro Tag mehr, wenn eine langsame Gewichtszunahme für dich in Ordnung ist',
                 ],
-                ['Protein', '110–140 g (1,8–2,2 g pro kg), verteilt auf 3–5 Mahlzeiten mit je 20–35 g'],
-                ['Fett', '50–65 g, mindestens 20 % der Kalorien'],
+                ['Protein', '110–130 g, verteilt auf 3–5 Mahlzeiten mit je 20–35 g'],
+                ['Fett', '50–65 g, angepasst an die Gesamtkalorien'],
                 ['Kohlenhydrate', 'Die restlichen Kalorien; einen Teil davon rund ums Training'],
                 ['Wasser', 'Etwa 2–2,5 l, an aktiven Tagen mehr'],
-                [
-                  'Kreatin (optional)',
-                  '3–5 g Kreatin-Monohydrat. Beginne vor den ersten Messungen, da es etwas Wassergewicht bringt.',
-                ],
-                ['Abnahmetempo', 'Höchstens 0,25–0,5 % des Körpergewichts pro Woche'],
+                ['Kreatin (optional)', '3–5 g Kreatin-Monohydrat'],
               ],
             },
-            { kind: 'heading', text: 'Zuerst den Erhaltungsbedarf bestimmen' },
+            { kind: 'heading', text: 'Erhaltungsbedarf bestimmen' },
             {
               kind: 'list',
               ordered: true,
               items: [
-                'Notiere 2–4 Wochen lang, was du isst, und wiege dich jeden Morgen.',
+                'Notiere 2–3 Wochen lang, was du isst, und wiege dich jeden Morgen.',
                 'Bleibt dein Wochendurchschnitt stabil, entspricht deine durchschnittliche Zufuhr deinem Erhaltungsbedarf.',
-                'Iss 5–10 % darunter.',
-                'Beurteile den Verlauf anhand von 3–4 Wochen Wochendurchschnitten und vergleiche dieselbe Zyklusphase.',
+                'Vergleiche Wochen in derselben Zyklusphase: Rund um die Periode verschiebt Wasser die Waage.',
               ],
-            },
-            {
-              kind: 'note',
-              text: 'Halte das Defizit 8–12 Wochen und kehre dann zum Erhaltungsbedarf zurück. Dauert dein Zyklus länger als 35 Tage oder bleibt eine Periode aus, geh zurück auf Erhaltung und lass es ärztlich abklären.',
             },
           ],
         },
@@ -376,46 +344,46 @@ export const gluteReconstruction: Plan = {
         {
           id: 'training',
           title: 'Wochenprogramm',
-          lead: '24 Arbeitssätze pro Woche: 14 für die Hüftstreckung, 10 für die Abduktion.',
+          lead: '22 Arbeitssätze pro Woche: 12 für die Hüftstreckung, 10 für die Abduktion.',
           blocks: [
             {
               kind: 'days',
               head: ['Übung', 'Sätze × Wdh.', 'Wdh. in Reserve', 'Pause'],
               days: [
                 {
-                  day: 'Montag',
+                  day: 'Montag · Projektion und Fülle oben',
                   rows: [
-                    ['Hip Thrust mit Langhantel', '4 × 8–10', '1–2', '2–3 Min.'],
-                    ['Hüftabduktion am Kabel, stehend', '3 × 8–12 pro Seite', '0–1', '1–2 Min.'],
-                    ['Kickback am Kabel', '2 × 10–15 pro Seite', '0–1', '1–2 Min.'],
+                    ['Schwerer Hip Thrust mit Langhantel', '4 × 6–10', '1–2', '2–3 Min.'],
+                    ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '1–2', '1–2 Min.'],
+                    ['Diagonaler Kickback am Kabel', '2 × 12–15 pro Seite', '1–2', '1–2 Min.'],
                   ],
                 },
                 {
-                  day: 'Mittwoch',
+                  day: 'Mittwoch · Rundung oben und aussen',
                   rows: [
-                    ['45°-Rückenstrecker, Fokus Gesäss', '3 × 10–15', '1–2', '2–3 Min.'],
-                    ['Abduktionsmaschine, vorgebeugt', '3 × 12–20', '0–1', '1–2 Min.'],
-                    ['Abduktionsmaschine, aufrecht', '2 × 12–20', '0–1', '1–2 Min.'],
+                    ['45°-Rückenstrecker, Fokus Gesäss', '2 × 10–15', '1–2', '2–3 Min.'],
+                    ['Abduktionsmaschine', '4 × 12–20', '1–2', '1–2 Min.'],
                   ],
                 },
                 {
-                  day: 'Samstag',
+                  day: 'Samstag · Volumen und Form',
                   rows: [
-                    ['Rumänisches Kreuzheben', '3 × 8–12', '1–2', '2–3 Min.'],
-                    ['Diagonaler Kickback am Kabel', '2 × 10–15 pro Seite', '0–1', '1–2 Min.'],
-                    ['Hüftabduktion am Kabel, stehend', '2 × 8–12 pro Seite', '0–1', '1–2 Min.'],
+                    ['Rumänisches Kreuzheben', '2 × 8–12', '1–2', '2–3 Min.'],
+                    ['Hip Thrust mit mittlerem Gewicht', '2 × 10–15', '1–2', '2–3 Min.'],
+                    ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '1–2', '1–2 Min.'],
                   ],
                 },
               ],
             },
             {
               kind: 'note',
-              text: 'Wiederholungen in Reserve: so viele Wiederholungen hättest du noch geschafft. Bei Abduktion und Kickbacks heisst 0–1, dass die letzte Wiederholung fast alles ist, was geht.',
+              text: 'Wiederholungen in Reserve: so viele saubere Wiederholungen hättest du noch geschafft. Bis zum Muskelversagen nur ab und zu, im letzten Satz einer Abduktion.',
             },
             {
               kind: 'list',
               items: [
-                'Möchtest du keinen Aufbau der hinteren Oberschenkel, ersetze das rumänische Kreuzheben durch Hip Thrust mit 3 × 10–12.',
+                'Machst du mit 24 Sätzen pro Woche bereits Fortschritte und erholst dich gut, musst du nicht auf 22 reduzieren.',
+                'Bulgarische Split Squats sind optional: Sie bauen Gesäss und Oberschenkel auf. Lass sie weg, wenn die Oberschenkel schlank bleiben sollen.',
                 'Ist das dein einziges Training, ergänze pro Woche je 2–3 Sätze einer Druckübung, einer Zugübung und Beinpresse oder Kniebeuge mit deinen aktuellen Gewichten, um den restlichen Körper zu erhalten.',
               ],
             },
@@ -423,10 +391,10 @@ export const gluteReconstruction: Plan = {
             {
               kind: 'list',
               items: [
-                'Hip Thrust: oben kurz halten, den unteren Rücken nicht überstrecken.',
-                'Rückenstrecker: bis in die volle Hüftbeugung absenken.',
-                'Hüftabduktion: kontrollierter Bewegungsumfang, kein Schwung. Am Kabel das Becken ruhig halten.',
-                'Kickbacks: die Hüfte nicht mitdrehen.',
+                'Hip Thrust: oben kurz halten und die Hüfte ganz strecken, ohne ins Hohlkreuz zu gehen.',
+                'Abduktion am Kabel: Becken ruhig halten, kein Schwung, kontrolliert zurück.',
+                'Rumänisches Kreuzheben: Hüfte nach hinten schieben und kontrolliert in die Dehnung gehen.',
+                'Rückenstrecker: aus der Hüfte bewegen, nicht durch Überstrecken des unteren Rückens.',
               ],
             },
           ],
@@ -434,29 +402,32 @@ export const gluteReconstruction: Plan = {
         {
           id: 'progression',
           title: 'Steigerung über 12 Wochen',
-          lead: 'Bleib beim Gewicht, bis jeder Satz das obere Ende des Wiederholungsbereichs bei der vorgegebenen Anstrengung erreicht. Dann erhöhe um den kleinsten Schritt und beginne wieder am unteren Ende.',
+          lead: 'Bleib beim Gewicht, bis jeder Satz das obere Ende des Wiederholungsbereichs erreicht. Dann erhöhe um den kleinsten Schritt und beginne wieder am unteren Ende. Steigere die Abduktionen so konsequent wie den Hip Thrust.',
           blocks: [
             {
               kind: 'table',
               head: ['Wochen', 'Schwerpunkt'],
               rows: [
-                [
-                  '1–2',
-                  'Gewichte einstellen. Führe den letzten Satz jeder Abduktion und jedes Kickbacks einmal bis zum echten Muskelversagen aus, um zu spüren, wie sich 0–1 Wiederholungen in Reserve anfühlen. Ausgangsmasse und Fotos festhalten.',
-                ],
-                ['3–7', 'Mit der Regel oben steigern, bei gleicher Satzzahl.'],
-                [
-                  '8–11',
-                  'Verbessern sich Hip Thrust und Rückenstrecker weiter, ergänze einen Satz bei einer oder zwei Hüftstreck-Übungen. Die Abduktionssätze bleiben gleich.',
-                ],
-                ['12', 'Auswerten: Fotos, Masse, Kraft.'],
+                ['1–2', 'Arbeitsgewichte festlegen und Ausgangsfotos, -masse und -kraftwerte festhalten.'],
+                ['3–11', 'Mit der Regel oben steigern, bei gleicher Satzzahl.'],
+                ['12', 'Neu beurteilen: Fotos, Masse, Kraft und Körpergewicht.'],
               ],
             },
             {
               kind: 'list',
               items: [
-                'Stagniert eine Übung 2–3 Wochen, prüfe zuerst die Anstrengung und wechsle dann die Variante.',
-                'Kein fest geplanter Deload. Lege eine Woche mit halbem Umfang nur ein, wenn die Wiederholungen bei den Hauptübungen in zwei Einheiten hintereinander sinken.',
+                'Stagniert eine Übung 2–3 Wochen, prüfe zuerst Anstrengung, Schlaf und Ernährung und wechsle dann die Variante.',
+                'Lege eine Woche mit halbem Umfang nur ein, wenn die Wiederholungen bei den Hauptübungen in zwei Einheiten hintereinander sinken.',
+              ],
+            },
+            { kind: 'heading', text: 'Vermeiden' },
+            {
+              kind: 'list',
+              items: [
+                'Mehr als 24 Sätze pro Woche ohne klaren Grund.',
+                'Viele verschiedene Kickback-Varianten.',
+                'Starke Kalorienreduktion während des Aufbaus.',
+                'Eine Beckenkippung korrigieren, die nicht persönlich abgeklärt wurde.',
               ],
             },
           ],
@@ -469,20 +440,12 @@ export const gluteReconstruction: Plan = {
               kind: 'table',
               head: ['Aktivität', 'Umfang'],
               rows: [
+                ['Gehen', 'Deine üblichen Tagesschritte stabil halten, damit der Erhaltungsbedarf gleich bleibt'],
                 [
-                  'Gehen',
-                  'Ein fixes Tagesziel zwischen 7000 und 10 000 Schritten, als Wochendurchschnitt. Leite es von deinem jetzigen Pensum ab.',
+                  'Laufband mit Steigung (optional)',
+                  'Bis zu 2 × 20 Min. pro Woche, an trainingsfreien Tagen oder mit mindestens 2–3 Stunden Abstand zum Krafttraining',
                 ],
-                [
-                  'Laufband mit Steigung',
-                  '2 × 20 Min. pro Woche, an trainingsfreien Tagen oder mit mindestens 2–3 Stunden Abstand zum Krafttraining',
-                ],
-                ['Velo (optional)', '1 × 15–20 Min. pro Woche'],
               ],
-            },
-            {
-              kind: 'note',
-              text: 'Moderates Cardio schont die Erholung; es verbrennt nicht besser Fett. Fettabbau lässt sich nicht gezielt auf Bauch oder Oberschenkel lenken.',
             },
           ],
         },
@@ -493,9 +456,9 @@ export const gluteReconstruction: Plan = {
             {
               kind: 'list',
               items: [
-                'Schlaf: jede Nacht 7–9 Stunden im Bett.',
+                'Schlaf: 7–9 Stunden pro Nacht.',
                 'Alkohol: nach dem Training nicht viel trinken.',
-                'Stress: in einer stressigen Woche oder bei wenig Schlaf die Gewichte halten. Eine Stagnation in so einer Woche spricht für fehlende Erholung, nicht gegen das Programm.',
+                'Stress: in einer stressigen Woche oder bei wenig Schlaf die Gewichte halten statt steigern.',
               ],
             },
           ],
@@ -503,42 +466,26 @@ export const gluteReconstruction: Plan = {
         {
           id: 'tracking',
           title: 'Verlauf messen',
+          lead: 'Alle 4 Wochen unter gleichen Bedingungen: gleiche Tageszeit, gleiches Licht, gleiche Kleidung, nicht nach dem Training und in derselben Zyklusphase.',
           blocks: [
             {
               kind: 'table',
-              head: ['Messgrösse', 'Wie', 'Wie oft'],
+              head: ['Messgrösse', 'Wie'],
               rows: [
-                [
-                  'Körpergewicht',
-                  'Morgens nach der Toilette. Nur Wochendurchschnitte vergleichen.',
-                  'Täglich oder mindestens 3–4 Mal pro Woche',
-                ],
-                [
-                  'Taille, Hüfte, Oberschenkelmitte',
-                  'Gleiche Stelle, entspannt, am Ende einer normalen Ausatmung. Durchschnitt aus 2–3 Messungen.',
-                  'Alle 2 Wochen, in derselben Zyklusphase',
-                ],
-                [
-                  'Fotos',
-                  'Gleiches Licht, gleicher Abstand, gleiche Kleidung und Tageszeit. Nicht nach dem Training.',
-                  'Wochen 0, 4, 8, 12',
-                ],
-                [
-                  'Kraft',
-                  'Wiederholungen bei festem Gewicht und gleicher Technik: Hip Thrust, rumänisches Kreuzheben, Abduktion am Kabel.',
-                  'Jede Einheit',
-                ],
-                ['Schritte, Schlaf, Zyklus', 'Wochendurchschnitte. Beginn jeder Periode notieren.', 'Laufend'],
+                ['Fotos', 'Entspannt von hinten, von der Seite und schräg von hinten (45°)'],
+                ['Hüfte', 'Umfang an der breitesten Stelle des Gesässes'],
+                ['Obere Hüfte', 'Umfang an einem festen Punkt knapp unter der Taille'],
+                ['Taille und Oberschenkel', 'Taille an der schmalsten Stelle; Oberschenkel in der Mitte'],
+                ['Kraft', 'Gewichte und Wiederholungen bei jeder Übung, jede Einheit'],
+                ['Körpergewicht', 'Morgens wiegen, als Wochendurchschnitt vergleichen'],
               ],
             },
-            { kind: 'heading', text: 'Zwischenstand in Woche 4, 8 und 12' },
+            { kind: 'heading', text: 'Ergebnisse lesen' },
             {
               kind: 'list',
               items: [
-                'Weitermachen, wenn die Kraftwerte steigen und Taille oder Gewicht gleich bleiben oder sinken.',
-                'Stagnieren die Kraftwerte 3–4 Wochen, obwohl Schlaf und Protein stimmen, wechsle auf Erhaltungskalorien. Das Defizit nicht vergrössern.',
-                'Der Hüftumfang kann sinken, während das Gesäss wächst, weil auch dort Fett verloren geht. Beurteile Taille, Kraft und Fotos zusammen.',
-                'Ist nach Woche 12 die Taille schmaler und die Kraft höher, plane den nächsten Block mit Erhaltungskalorien oder einem kleinen Überschuss.',
+                'Auf Kurs: Kraftwerte steigen, obere Hüfte und Hüfte bleiben gleich oder nehmen zu, Oberschenkel bleiben gleich.',
+                'Stagnieren die Kraftwerte 3–4 Wochen, obwohl Schlaf und Protein stimmen und das Gewicht stabil ist, iss 100–150 kcal pro Tag mehr.',
               ],
             },
           ],
