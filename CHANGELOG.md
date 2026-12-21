@@ -6,6 +6,12 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+- **Glute plan** at `/glute_reconstruction` is now a 12-week **growth phase**: maintenance
+  calories instead of a deficit, a 22-set routine with hip thrusts twice a week and 10 abduction
+  sets, and 4-weekly tracking with rear, side and 45° photos.
+- README: complete "Add a plan" steps (entry reference, content import, title and description).
+
 ### Added
 - **Plan pages** — standalone, bilingual plan pages rendered by `PlanPage` from typed
   content in `src/plans/`. First plan: **Glute recomposition** (12 weeks: nutrition
