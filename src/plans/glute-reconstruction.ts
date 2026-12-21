@@ -107,7 +107,7 @@ export const gluteReconstruction: Plan = {
                   day: 'Wednesday · Heavy: projection and upper fullness',
                   rows: [
                     ['Heavy barbell hip thrust', '4 × 6–10', '1–2', '2–3 min'],
-                    ['Standing cable hip abduction', '3 × 10–15 per side', '1–2', '1–2 min'],
+                    ['Standing cable hip abduction', '3 × 10–15 per side', '0–1', '1–2 min'],
                   ],
                 },
                 {
@@ -115,28 +115,28 @@ export const gluteReconstruction: Plan = {
                   rows: [
                     ['Romanian deadlift', '2 × 8–12', '1–2', '2–3 min'],
                     ['45° back extension, glute-focused', '2 × 10–15', '1–2', '2–3 min'],
-                    ['Seated hip abduction', '2 × 12–20', '1–2', '1–2 min'],
+                    ['Seated hip abduction, leaning forward', '2 × 12–20', '0–1', '1–2 min'],
                   ],
                 },
                 {
                   day: 'Saturday · Light: upper and outer roundness',
                   rows: [
-                    ['Seated hip abduction', '2 × 12–20', '1–2', '1–2 min'],
-                    ['Diagonal cable kickback', '2 × 12–15 per side', '1–2', '1–2 min'],
+                    ['Seated hip abduction, upright', '2 × 12–20', '0–1', '1–2 min'],
+                    ['Diagonal cable kickback', '2 × 12–15 per side', '0–1', '1–2 min'],
                   ],
                 },
                 {
                   day: 'Sunday · Size and shape',
                   rows: [
                     ['Moderate-weight hip thrust', '2 × 10–15', '1–2', '2–3 min'],
-                    ['Standing cable hip abduction', '3 × 10–15 per side', '1–2', '1–2 min'],
+                    ['Standing cable hip abduction', '3 × 10–15 per side', '0–1', '1–2 min'],
                   ],
                 },
               ],
             },
             {
               kind: 'note',
-              text: 'Reps in reserve is how many more good reps you could have done. Go to failure only now and then, on the last set of an abduction.',
+              text: 'Reps in reserve is how many more good reps you could have done. Hip thrust, Romanian deadlift and back extension stop 1–2 reps short. Abductions and kickbacks go to 0–1: at 12–20 reps most people stop well before they think, and these exercises cost little recovery.',
             },
             {
               kind: 'list',
@@ -154,6 +154,7 @@ export const gluteReconstruction: Plan = {
               items: [
                 'Hip thrust: pause briefly at the top and finish the hip extension without arching the lower back.',
                 'Cable abduction: keep the pelvis still, no swinging, and control the way back.',
+                'Seated abduction: leaning the torso forward shifts work toward the upper glutes; sitting upright toward the outer hip.',
                 'Romanian deadlift: push the hips back and keep a controlled stretch.',
                 'Back extension: move through the hips, not by over-arching the lower back.',
               ],
@@ -207,7 +208,7 @@ export const gluteReconstruction: Plan = {
                 ['Walking', 'Keep your usual daily steps steady, so your maintenance stays the same'],
                 [
                   'Incline treadmill (optional)',
-                  'Up to 2 × 20 min a week, on Monday, Tuesday or Thursday, or at least 2–3 hours away from lifting',
+                  'Up to 2 × 20 min a week, on days without lifting (Monday, Thursday, or Tuesday when there is no session), or at least 2–3 hours away from lifting',
                 ],
               ],
             },
@@ -362,7 +363,7 @@ export const gluteReconstruction: Plan = {
                   day: 'Mittwoch · Schwer: Projektion und Fülle oben',
                   rows: [
                     ['Schwerer Hip Thrust mit Langhantel', '4 × 6–10', '1–2', '2–3 Min.'],
-                    ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '1–2', '1–2 Min.'],
+                    ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '0–1', '1–2 Min.'],
                   ],
                 },
                 {
@@ -370,28 +371,28 @@ export const gluteReconstruction: Plan = {
                   rows: [
                     ['Rumänisches Kreuzheben', '2 × 8–12', '1–2', '2–3 Min.'],
                     ['45°-Rückenstrecker, Fokus Gesäss', '2 × 10–15', '1–2', '2–3 Min.'],
-                    ['Abduktionsmaschine', '2 × 12–20', '1–2', '1–2 Min.'],
+                    ['Abduktionsmaschine, vorgebeugt', '2 × 12–20', '0–1', '1–2 Min.'],
                   ],
                 },
                 {
                   day: 'Samstag · Leicht: Rundung oben und aussen',
                   rows: [
-                    ['Abduktionsmaschine', '2 × 12–20', '1–2', '1–2 Min.'],
-                    ['Diagonaler Kickback am Kabel', '2 × 12–15 pro Seite', '1–2', '1–2 Min.'],
+                    ['Abduktionsmaschine, aufrecht', '2 × 12–20', '0–1', '1–2 Min.'],
+                    ['Diagonaler Kickback am Kabel', '2 × 12–15 pro Seite', '0–1', '1–2 Min.'],
                   ],
                 },
                 {
                   day: 'Sonntag · Volumen und Form',
                   rows: [
                     ['Hip Thrust mit mittlerem Gewicht', '2 × 10–15', '1–2', '2–3 Min.'],
-                    ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '1–2', '1–2 Min.'],
+                    ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '0–1', '1–2 Min.'],
                   ],
                 },
               ],
             },
             {
               kind: 'note',
-              text: 'Wiederholungen in Reserve: so viele saubere Wiederholungen hättest du noch geschafft. Bis zum Muskelversagen nur ab und zu, im letzten Satz einer Abduktion.',
+              text: 'Wiederholungen in Reserve: so viele saubere Wiederholungen hättest du noch geschafft. Hip Thrust, rumänisches Kreuzheben und Rückenstrecker enden 1–2 Wiederholungen vorher. Abduktionen und Kickbacks gehen auf 0–1: Bei 12–20 Wiederholungen hören die meisten deutlich früher auf, als sie denken, und diese Übungen kosten wenig Erholung.',
             },
             {
               kind: 'list',
@@ -409,6 +410,7 @@ export const gluteReconstruction: Plan = {
               items: [
                 'Hip Thrust: oben kurz halten und die Hüfte ganz strecken, ohne ins Hohlkreuz zu gehen.',
                 'Abduktion am Kabel: Becken ruhig halten, kein Schwung, kontrolliert zurück.',
+                'Abduktionsmaschine: Vorbeugen verlagert die Arbeit Richtung oberes Gesäss, aufrechtes Sitzen Richtung äussere Hüfte.',
                 'Rumänisches Kreuzheben: Hüfte nach hinten schieben und kontrolliert in die Dehnung gehen.',
                 'Rückenstrecker: aus der Hüfte bewegen, nicht durch Überstrecken des unteren Rückens.',
               ],
@@ -459,7 +461,7 @@ export const gluteReconstruction: Plan = {
                 ['Gehen', 'Deine üblichen Tagesschritte stabil halten, damit der Erhaltungsbedarf gleich bleibt'],
                 [
                   'Laufband mit Steigung (optional)',
-                  'Bis zu 2 × 20 Min. pro Woche, am Montag, Dienstag oder Donnerstag, oder mit mindestens 2–3 Stunden Abstand zum Krafttraining',
+                  'Bis zu 2 × 20 Min. pro Woche, an Tagen ohne Krafttraining (Montag, Donnerstag, oder Dienstag ohne Einheit), oder mit mindestens 2–3 Stunden Abstand zum Krafttraining',
                 ],
               ],
             },

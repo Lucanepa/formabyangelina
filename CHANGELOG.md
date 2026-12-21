@@ -8,6 +8,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 - **Glute plan:** 4 sessions a week (Wednesday, Friday, Saturday, Sunday) with the same 22 sets.
+- **Glute plan:** abductions and kickbacks to 0–1 reps in reserve; seated abduction leaning forward on Friday and upright on Saturday; cardio stays away from lifting in Tuesday weeks.
 - **Glute plan** at `/glute_reconstruction` is now a 12-week **growth phase**: maintenance
   calories instead of a deficit, a 22-set routine with hip thrusts twice a week and 10 abduction
   sets, and 4-weekly tracking with rear, side and 45° photos.
