@@ -183,6 +183,7 @@ export const gluteReconstruction: Plan = {
               items: [
                 'If a lift stalls for 2–3 weeks, check your effort, sleep and food first, then change the variant.',
                 'Take one half-volume week only if reps on the main lifts drop in two sessions in a row.',
+                'Every 3–4 weeks, take the last set of the heavy hip thrust to failure, on a Smith machine or with a spotter. It shows how close 1–2 reps in reserve really is. Keep the other heavy sets 1–2 reps short.',
               ],
             },
             { kind: 'heading', text: 'Avoid' },
@@ -436,6 +437,7 @@ export const gluteReconstruction: Plan = {
               items: [
                 'Stagniert eine Übung 2–3 Wochen, prüfe zuerst Anstrengung, Schlaf und Ernährung und wechsle dann die Variante.',
                 'Lege eine Woche mit halbem Umfang nur ein, wenn die Wiederholungen bei den Hauptübungen in zwei Einheiten hintereinander sinken.',
+                'Alle 3–4 Wochen den letzten Satz des schweren Hip Thrust bis zum Muskelversagen ausführen, an der Multipresse oder mit Sicherung. So siehst du, wie nah 1–2 Wiederholungen in Reserve wirklich sind. Die übrigen schweren Sätze enden 1–2 Wiederholungen vorher.',
               ],
             },
             { kind: 'heading', text: 'Vermeiden' },
