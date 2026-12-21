@@ -8,7 +8,7 @@ export const gluteReconstruction: Plan = {
   slug: 'glute_reconstruction',
   content: {
     en: {
-      eyebrow: '12-week growth phase · 3 sessions a week',
+      eyebrow: '12-week growth phase · 4 sessions a week',
       title: 'Glute growth phase',
       summary:
         'Fuller upper and outer glutes, more overall size and a higher, rounder shape, while keeping the existing lower-glute volume and the thighs slim.',
@@ -97,31 +97,37 @@ export const gluteReconstruction: Plan = {
         {
           id: 'training',
           title: 'Weekly programme',
-          lead: '22 working sets a week: 12 for hip extension, 10 for abduction.',
+          lead: '22 working sets a week over 4 days: 12 for hip extension, 10 for abduction. Friday to Sunday are three days in a row, so Saturday stays light and the heavy hip thrust sits on Wednesday.',
           blocks: [
             {
               kind: 'days',
               head: ['Exercise', 'Sets × reps', 'Reps in reserve', 'Rest'],
               days: [
                 {
-                  day: 'Monday · Projection and upper fullness',
+                  day: 'Wednesday · Heavy: projection and upper fullness',
                   rows: [
                     ['Heavy barbell hip thrust', '4 × 6–10', '1–2', '2–3 min'],
                     ['Standing cable hip abduction', '3 × 10–15 per side', '1–2', '1–2 min'],
+                  ],
+                },
+                {
+                  day: 'Friday · Overall size under stretch',
+                  rows: [
+                    ['Romanian deadlift', '2 × 8–12', '1–2', '2–3 min'],
+                    ['45° back extension, glute-focused', '2 × 10–15', '1–2', '2–3 min'],
+                    ['Seated hip abduction', '2 × 12–20', '1–2', '1–2 min'],
+                  ],
+                },
+                {
+                  day: 'Saturday · Light: upper and outer roundness',
+                  rows: [
+                    ['Seated hip abduction', '2 × 12–20', '1–2', '1–2 min'],
                     ['Diagonal cable kickback', '2 × 12–15 per side', '1–2', '1–2 min'],
                   ],
                 },
                 {
-                  day: 'Wednesday · Upper and outer roundness',
+                  day: 'Sunday · Size and shape',
                   rows: [
-                    ['45° back extension, glute-focused', '2 × 10–15', '1–2', '2–3 min'],
-                    ['Seated hip abduction', '4 × 12–20', '1–2', '1–2 min'],
-                  ],
-                },
-                {
-                  day: 'Saturday · Overall size and shape',
-                  rows: [
-                    ['Romanian deadlift', '2 × 8–12', '1–2', '2–3 min'],
                     ['Moderate-weight hip thrust', '2 × 10–15', '1–2', '2–3 min'],
                     ['Standing cable hip abduction', '3 × 10–15 per side', '1–2', '1–2 min'],
                   ],
@@ -136,6 +142,8 @@ export const gluteReconstruction: Plan = {
               kind: 'list',
               items: [
                 'If you are already progressing and recovering well on 24 sets a week, there is no need to cut back to 22.',
+                'If Sunday\'s hip thrust suffers after Friday and Saturday, move Saturday\'s sets to Wednesday.',
+                'In a week with a Tuesday afternoon session, do Saturday\'s session on Tuesday and rest on Saturday. Do not add sets.',
                 'Bulgarian split squats are optional: they grow the glutes and the thighs. Leave them out to keep the thighs slim.',
                 'If this is your only training, add 2–3 weekly sets each of one push, one pull and one leg press or squat at your current loads, to maintain the rest of your body.',
               ],
@@ -199,7 +207,7 @@ export const gluteReconstruction: Plan = {
                 ['Walking', 'Keep your usual daily steps steady, so your maintenance stays the same'],
                 [
                   'Incline treadmill (optional)',
-                  'Up to 2 × 20 min a week, on non-lifting days or at least 2–3 hours away from lifting',
+                  'Up to 2 × 20 min a week, on Monday, Tuesday or Thursday, or at least 2–3 hours away from lifting',
                 ],
               ],
             },
@@ -252,7 +260,7 @@ export const gluteReconstruction: Plan = {
     },
 
     de: {
-      eyebrow: '12-wöchige Aufbauphase · 3 Einheiten pro Woche',
+      eyebrow: '12-wöchige Aufbauphase · 4 Einheiten pro Woche',
       title: 'Glute-Aufbauphase',
       summary:
         'Vollere obere und äussere Gesässmuskulatur, mehr Volumen und eine höhere, rundere Form. Das vorhandene Volumen im unteren Gesäss bleibt, die Oberschenkel bleiben schlank.',
@@ -344,31 +352,37 @@ export const gluteReconstruction: Plan = {
         {
           id: 'training',
           title: 'Wochenprogramm',
-          lead: '22 Arbeitssätze pro Woche: 12 für die Hüftstreckung, 10 für die Abduktion.',
+          lead: '22 Arbeitssätze pro Woche an 4 Tagen: 12 für die Hüftstreckung, 10 für die Abduktion. Freitag bis Sonntag sind drei Tage hintereinander, deshalb bleibt der Samstag leicht und der schwere Hip Thrust liegt am Mittwoch.',
           blocks: [
             {
               kind: 'days',
               head: ['Übung', 'Sätze × Wdh.', 'Wdh. in Reserve', 'Pause'],
               days: [
                 {
-                  day: 'Montag · Projektion und Fülle oben',
+                  day: 'Mittwoch · Schwer: Projektion und Fülle oben',
                   rows: [
                     ['Schwerer Hip Thrust mit Langhantel', '4 × 6–10', '1–2', '2–3 Min.'],
                     ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '1–2', '1–2 Min.'],
+                  ],
+                },
+                {
+                  day: 'Freitag · Volumen unter Dehnung',
+                  rows: [
+                    ['Rumänisches Kreuzheben', '2 × 8–12', '1–2', '2–3 Min.'],
+                    ['45°-Rückenstrecker, Fokus Gesäss', '2 × 10–15', '1–2', '2–3 Min.'],
+                    ['Abduktionsmaschine', '2 × 12–20', '1–2', '1–2 Min.'],
+                  ],
+                },
+                {
+                  day: 'Samstag · Leicht: Rundung oben und aussen',
+                  rows: [
+                    ['Abduktionsmaschine', '2 × 12–20', '1–2', '1–2 Min.'],
                     ['Diagonaler Kickback am Kabel', '2 × 12–15 pro Seite', '1–2', '1–2 Min.'],
                   ],
                 },
                 {
-                  day: 'Mittwoch · Rundung oben und aussen',
+                  day: 'Sonntag · Volumen und Form',
                   rows: [
-                    ['45°-Rückenstrecker, Fokus Gesäss', '2 × 10–15', '1–2', '2–3 Min.'],
-                    ['Abduktionsmaschine', '4 × 12–20', '1–2', '1–2 Min.'],
-                  ],
-                },
-                {
-                  day: 'Samstag · Volumen und Form',
-                  rows: [
-                    ['Rumänisches Kreuzheben', '2 × 8–12', '1–2', '2–3 Min.'],
                     ['Hip Thrust mit mittlerem Gewicht', '2 × 10–15', '1–2', '2–3 Min.'],
                     ['Hüftabduktion am Kabel, stehend', '3 × 10–15 pro Seite', '1–2', '1–2 Min.'],
                   ],
@@ -383,6 +397,8 @@ export const gluteReconstruction: Plan = {
               kind: 'list',
               items: [
                 'Machst du mit 24 Sätzen pro Woche bereits Fortschritte und erholst dich gut, musst du nicht auf 22 reduzieren.',
+                'Leidet der Hip Thrust am Sonntag nach Freitag und Samstag, verschiebe die Samstagssätze auf den Mittwoch.',
+                'In einer Woche mit Training am Dienstagnachmittag: Samstagseinheit am Dienstag machen und am Samstag pausieren. Keine Sätze hinzufügen.',
                 'Bulgarische Split Squats sind optional: Sie bauen Gesäss und Oberschenkel auf. Lass sie weg, wenn die Oberschenkel schlank bleiben sollen.',
                 'Ist das dein einziges Training, ergänze pro Woche je 2–3 Sätze einer Druckübung, einer Zugübung und Beinpresse oder Kniebeuge mit deinen aktuellen Gewichten, um den restlichen Körper zu erhalten.',
               ],
@@ -443,7 +459,7 @@ export const gluteReconstruction: Plan = {
                 ['Gehen', 'Deine üblichen Tagesschritte stabil halten, damit der Erhaltungsbedarf gleich bleibt'],
                 [
                   'Laufband mit Steigung (optional)',
-                  'Bis zu 2 × 20 Min. pro Woche, an trainingsfreien Tagen oder mit mindestens 2–3 Stunden Abstand zum Krafttraining',
+                  'Bis zu 2 × 20 Min. pro Woche, am Montag, Dienstag oder Donnerstag, oder mit mindestens 2–3 Stunden Abstand zum Krafttraining',
                 ],
               ],
             },
