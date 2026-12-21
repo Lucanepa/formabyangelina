@@ -8,7 +8,7 @@ test('plan page renders its hero and training days', async ({ page }) => {
   await expect(page.getByTestId('plan-hero').getByRole('heading', { level: 1 })).toContainText(
     'Glute-Aufbauphase',
   )
-  await expect(page.getByTestId('plan-day')).toHaveCount(3)
+  await expect(page.getByTestId('plan-day')).toHaveCount(4)
 })
 
 test('plan page switches to English', async ({ page }) => {
