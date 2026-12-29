@@ -22,16 +22,30 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - README: complete "Add a plan" steps (entry reference, content import, title and description).
 
 ### Added
+- **Training & experience** list in the About section (DE + EN): physiotherapy training
+  (Bavaria, 2012), physiotherapy work in Bavaria and Switzerland since 2012, yoga teacher
+  training (AirYoga Zürich, 2022), nutrition coach training (SAFS Zürich, 2023) and EMR
+  recognition for manual lymphatic drainage.
 - **Plan pages** — standalone, bilingual plan pages rendered by `PlanPage` from typed
   content in `src/plans/`. First plan: **Glute recomposition** (12 weeks: nutrition
   targets, weekly programme, progression rule, cardio, recovery, tracking) at
   `/glute_reconstruction`. Each plan is its own Vite HTML entry, so it is served on any
   static host without rewrite rules; the page is `noindex` and not in the nav or sitemap.
+
+## [1.1.0] — 2026-12-03
+
+### Added
+- **Impressum and privacy policy** at `/impressum` and `/datenschutz` (DE + EN), linked
+  from the footer. Business details live in `src/config/legal.ts`; address, email and UID
+  still need Angelina's input and show as highlighted markers until filled in.
+- **Prerendering**: the build writes static HTML for every page, with per-page title,
+  description and canonical URL for the legal pages.
+- **Share image** `public/og-image.png` (1200×630) for Open Graph and Twitter cards,
+  replacing the SVG logo that most platforms don't show.
+- **CI**: GitHub Actions runs build, unit and e2e tests on pull requests and `main`.
 - **SEO essentials** — `public/robots.txt` + `public/sitemap.xml`; German `<title>` and
   meta description, `canonical`, `theme-color`, Open Graph + Twitter cards, and
-  `HealthAndBeautyBusiness` JSON-LD (Zürich, services, CHF 100–200). Share image is an
-  interim logo SVG pending a dedicated 1200×630 raster. (Search Console submission +
-  prerendering are still open.)
+  `HealthAndBeautyBusiness` JSON-LD (Zürich, services, CHF 100–200).
 - **Packages** section — prepaid 5- and 10-session bundles (`packages` in
   `src/config/booking.ts`). Cal.com has no native package feature, so each "Buy"
   links to a **Stripe Payment Link** (created in the same Stripe account connected
@@ -39,6 +53,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   usage tracked manually. "Buy" stays disabled until a `paymentUrl` is set.
 
 ### Changed
+- Plainer site copy in German and English: fewer dashes and stacked lists, no filler
+  phrases; meta descriptions state the hourly rate instead of "ab CHF 100".
+- Saved dark mode is applied before the first paint.
 - Replaced placeholder `TODO` copy with real content — hero tagline, the four service
   descriptions, and Angelina's bio — in `src/i18n/{de,en}.json`.
 - Footer: removed unverified contact details (phone, email, Instagram). Contact is now
