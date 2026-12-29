@@ -227,7 +227,7 @@ export function PlanPage({ plan }: { plan: Plan }) {
       </header>
 
       <main>
-        <div className="bg-linear-to-b/oklch from-secondary/40 to-transparent">
+        <div>
           <section className="mx-auto max-w-5xl px-5 pt-12 pb-10 sm:pt-16" data-testid="plan-hero">
             <a
               href="/"
@@ -265,7 +265,7 @@ export function PlanPage({ plan }: { plan: Plan }) {
             >
               {content.stats.map((s) => (
                 <div key={s.label} className="rounded-xl border bg-card p-4 shadow-card">
-                  <dt className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
+                  <dt className="text-sm text-muted-foreground">
                     {s.label}
                   </dt>
                   <dd className="mt-1 font-semibold tabular-nums">{s.value}</dd>

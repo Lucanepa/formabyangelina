@@ -15,8 +15,7 @@
   "services": {
     "title": "Angebot",
     "subtitle": "Jedes der vier Angebote kostet {price} pro Stunde.",
-    "book": "Buchen",
-    "perHour": "/ Std.",
+    "book": "Termin buchen",
     "personalTraining": {
       "title": "Personal Training",
       "description": "Individuelles Krafttraining, abgestimmt auf deinen Körper und deine Ziele, für mehr Kraft, Stabilität und Sicherheit in der Bewegung."

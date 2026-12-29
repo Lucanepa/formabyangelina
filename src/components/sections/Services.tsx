@@ -1,14 +1,8 @@
-import {
-  Card,
-  CardHeader,
-  CardTitle,
-  CardContent,
-  CardFooter,
-} from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { services, calcom, formatCHF } from '@/config/booking'
 import { useT } from '@/i18n'
 
+/** All four services book the same session, so price and booking link appear once. */
 export function Services() {
   const t = useT()
   return (
@@ -20,39 +14,30 @@ export function Services() {
         </p>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2" data-testid="services">
+      <ul className="divide-y divide-border border-y border-border" data-testid="services">
         {services.map((s) => {
           const Icon = s.icon
           return (
-            <Card
+            <li
               key={s.id}
-              data-testid={`service-card-${s.id}`}
-              className="reveal-on-scroll flex flex-col rounded-xl shadow-card"
+              data-testid={`service-${s.id}`}
+              className="grid gap-2 py-6 sm:grid-cols-[2fr_3fr] sm:gap-10"
             >
-              <CardHeader>
-                <div className="flex items-center gap-3">
-                  <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-accent text-accent-foreground">
-                    <Icon className="size-5" weight="duotone" aria-hidden />
-                  </span>
-                  <CardTitle>{t(`services.${s.i18nKey}.title`)}</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent className="flex-1 text-sm text-muted-foreground">
+              <h3 className="flex items-start gap-3 text-lg leading-snug font-semibold tracking-tight">
+                <Icon className="mt-0.5 size-5 shrink-0 text-primary" aria-hidden />
+                {t(`services.${s.i18nKey}.title`)}
+              </h3>
+              <p className="max-w-prose text-muted-foreground">
                 {t(`services.${s.i18nKey}.description`)}
-              </CardContent>
-              <CardFooter className="items-center justify-between">
-                <span className="text-sm font-medium tabular-nums">
-                  {formatCHF(calcom.hourlyCHF)}{' '}
-                  <span className="text-muted-foreground">{t('services.perHour')}</span>
-                </span>
-                <Button variant="outline" asChild>
-                  <a href="#booking">{t('services.book')}</a>
-                </Button>
-              </CardFooter>
-            </Card>
+              </p>
+            </li>
           )
         })}
-      </div>
+      </ul>
+
+      <Button className="mt-8" asChild>
+        <a href="#booking">{t('services.book')}</a>
+      </Button>
     </section>
   )
 }

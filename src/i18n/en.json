@@ -15,8 +15,7 @@
   "services": {
     "title": "Services",
     "subtitle": "Each of the four services costs {price} per hour.",
-    "book": "Book",
-    "perHour": "/ hr",
+    "book": "Book a session",
     "personalTraining": {
       "title": "Personal Training",
       "description": "One-on-one strength training, planned around your body and your goals. You train to get stronger and more stable, and to move with more confidence."
