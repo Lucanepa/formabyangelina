@@ -16,6 +16,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - README: complete "Add a plan" steps (entry reference, content import, title and description).
 
 ### Added
+- **Contact email** `info@formabyangelina.ch` in the footer contact section and Impressum (DE + EN), set in
+  `src/config/contact.ts`.
 - **Plan pages** — standalone, bilingual plan pages rendered by `PlanPage` from typed
   content in `src/plans/`. First plan: **Glute recomposition** (12 weeks: nutrition
   targets, weekly programme, progression rule, cardio, recovery, tracking) at

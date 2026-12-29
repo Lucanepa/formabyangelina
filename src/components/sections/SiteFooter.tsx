@@ -1,6 +1,10 @@
-import { MapPin } from '@phosphor-icons/react'
+import { EnvelopeSimple, MapPin } from '@phosphor-icons/react'
 import { LogoLockup } from '@/components/Logo'
+import { CONTACT_EMAIL } from '@/config/contact'
 import { useT } from '@/i18n'
+
+const linkClass =
+  'rounded-sm font-medium text-foreground underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
 
 export function SiteFooter({ bookingHref = '#booking' }: { bookingHref?: string }) {
   const t = useT()
@@ -15,11 +19,14 @@ export function SiteFooter({ bookingHref = '#booking' }: { bookingHref?: string 
             <li className="flex items-center gap-2">
               <MapPin aria-hidden className="size-4 shrink-0" /> {t('footer.location')}
             </li>
+            <li className="flex items-center gap-2">
+              <EnvelopeSimple aria-hidden className="size-4 shrink-0" />
+              <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
+                {CONTACT_EMAIL}
+              </a>
+            </li>
             <li>
-              <a
-                href={bookingHref}
-                className="rounded-sm font-medium text-foreground underline-offset-4 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              >
+              <a href={bookingHref} className={linkClass}>
                 {t('nav.book')}
               </a>
             </li>
@@ -30,6 +37,12 @@ export function SiteFooter({ bookingHref = '#booking' }: { bookingHref?: string 
         <div>
           <h3 className="text-sm font-semibold text-foreground">{t('footer.legalTitle')}</h3>
           <p className="mt-3 max-w-prose text-sm text-muted-foreground">{t('footer.legal')}</p>
+          <p className="mt-2 text-sm text-muted-foreground">
+            {t('footer.emailLabel')}:{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
+              {CONTACT_EMAIL}
+            </a>
+          </p>
         </div>
       </div>
 

@@ -58,7 +58,8 @@
     "contactTitle": "Contact",
     "location": "Zürich, Switzerland",
     "legalTitle": "Legal notice",
-    "legal": "Forma by Angelina · Angelina Bogner · Zürich, Switzerland. Contact via the online booking.",
+    "legal": "Forma by Angelina · Angelina Bogner · Zürich, Switzerland. Sessions are booked online.",
+    "emailLabel": "Email",
     "rights": "All rights reserved."
   },
   "plan": {
