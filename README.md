@@ -34,7 +34,7 @@ Angelina's real input before launch:
 
 - **About photo** — the About section shows a placeholder portrait; drop in a real image of Angelina (e.g. `/about.jpg`).
 - **Legal notice / Impressum** — `footer.legal` currently states only the verified facts (business name, proprietor Angelina Bogner, Zürich). Swiss law / Stripe expect full details (address, contact, and UID if registered) — extend it before enabling payments.
-- **Booking** — `src/config/booking.ts`: Cal.com **EU instance** (`www.cal.eu`), handle `formabyangelina`. Session is **CHF 100/hour**, offered as **1 / 2 hours** — one event type per length (`coaching`, `coaching-120`) so Stripe charges the right amount. The four service cards are descriptive focuses that all link to the Booking section, where a duration switch picks the event.
+- **Booking** — `src/config/booking.ts`: Cal.com **EU instance** (`www.cal.eu`), handle `formabyangelina`. Session is **CHF 100/hour**, offered as **1 / 2 hours** — one event type per length (`coaching`, `coaching-120`) so Stripe charges the right amount. The four services are descriptive focuses of the same session; the section shows the price once and links to the Booking section, where a duration switch picks the event.
 
 Dates/times: always go through `formatDate` / `formatTime` in `src/lib/utils.ts` (de-CH, `dd.mm.yyyy` and 24h `HH:MM`). Colours: use the semantic token utilities only (e.g. `bg-primary`, `text-muted-foreground`) — never raw hex.
 
@@ -60,8 +60,8 @@ Client plans are standalone pages outside the home page, e.g.
 ## Booking & payments
 
 Booking runs through **Cal.com's EU instance** (`www.cal.eu`) via `@calcom/embed-react`:
-the Booking section shows an inline calendar with a 1 / 2 / 3-hour switch, and the service
-cards link down to it. There is **no custom payment UI** — payments are handled by Cal.com's
+the Booking section shows an inline calendar with a 1 / 2 / 3-hour switch, and the services
+section links down to it. There is **no custom payment UI** — payments are handled by Cal.com's
 Stripe app on paid event types.
 
 ### Event types (one per duration)

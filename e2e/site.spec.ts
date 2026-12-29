@@ -10,9 +10,9 @@ test('hero renders', async ({ page }) => {
   await expect(hero.getByRole('heading', { level: 1 })).toContainText('Forma by Angelina')
 })
 
-test('all four service cards render', async ({ page }) => {
-  const cards = page.locator('[data-testid^="service-card-"]')
-  await expect(cards).toHaveCount(4)
+test('all four services render', async ({ page }) => {
+  const items = page.locator('[data-testid^="service-"]')
+  await expect(items).toHaveCount(4)
 })
 
 test('offers 1 and 2 hour booking options', async ({ page }) => {

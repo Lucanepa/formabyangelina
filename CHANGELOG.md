@@ -7,6 +7,12 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Changed
+- Plainer site copy in German and English (hero, services, packages, bio, page titles and meta
+  descriptions): no dash constructions or stock phrases, and the hourly rate stated as CHF 100
+  instead of "ab CHF 100".
+- Less template-like design: the hero drops its sparkle badge, gradient and button arrow; the four
+  services are a plain list with the price and booking link shown once; plan page labels are no
+  longer in capitals.
 - **Glute plan:** heavy hip thrust taken to failure on the last set every 3–4 weeks, as a check on reps in reserve.
 - **Glute plan:** 4 sessions a week (Wednesday, Friday, Saturday, Sunday) with the same 22 sets.
 - **Glute plan:** abductions and kickbacks to 0–1 reps in reserve; seated abduction leaning forward on Friday and upright on Saturday; cardio stays away from lifting in Tuesday weeks.

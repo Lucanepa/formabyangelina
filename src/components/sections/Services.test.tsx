@@ -13,11 +13,11 @@ function renderServices() {
 }
 
 describe('Services', () => {
-  it('renders all four service cards', () => {
+  it('renders all four services', () => {
     renderServices()
-    const cards = screen.getAllByTestId(/^service-card-/)
-    expect(cards).toHaveLength(4)
-    expect(cards).toHaveLength(services.length)
+    const items = screen.getAllByTestId(/^service-/)
+    expect(items).toHaveLength(4)
+    expect(items).toHaveLength(services.length)
   })
 
   it('renders the four service names (German default)', () => {
@@ -28,12 +28,9 @@ describe('Services', () => {
     expect(screen.getByText('Physiotherapie & Faszien-Release')).toBeInTheDocument()
   })
 
-  it('every Book link points to the booking section', () => {
+  it('shows the hourly rate and one link to the booking section', () => {
     renderServices()
-    const bookLinks = screen.getAllByRole('link', { name: 'Buchen' })
-    expect(bookLinks).toHaveLength(4)
-    for (const link of bookLinks) {
-      expect(link).toHaveAttribute('href', '#booking')
-    }
+    expect(screen.getByText(/CHF 100 pro Stunde/)).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Termin buchen' })).toHaveAttribute('href', '#booking')
   })
 })
