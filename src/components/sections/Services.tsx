@@ -15,7 +15,9 @@ export function Services() {
     <section id="services" className="mx-auto max-w-5xl scroll-mt-20 px-5 py-16">
       <div className="reveal-on-scroll mb-8">
         <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('services.title')}</h2>
-        <p className="mt-1 text-muted-foreground">{t('services.subtitle')}</p>
+        <p className="mt-1 text-muted-foreground">
+          {t('services.subtitle', { price: formatCHF(calcom.hourlyCHF) })}
+        </p>
       </div>
 
       <div className="grid gap-5 sm:grid-cols-2" data-testid="services">
